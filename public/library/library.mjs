@@ -158,7 +158,7 @@ function renderRecommend(eps){
  const pubw=node('label',undefined,'publish-wish'),pub=node('input');pub.type='checkbox';pubw.append(pub,document.createTextNode(' 🗂 「みんなの蔵書」に載せる（蔵書名・説明・回の一覧・ニックネームを、誰でも見られるようにします。ひとことは載りません。あとから管理人が非公開にすることがあります）'));
  const go=node('button','この内容で送る'),out=node('p');out.setAttribute('role','status');go.type='button';
  go.addEventListener('click',async()=>{if(!eps.length){out.textContent='蔵書に回が入っていません。';return;}go.disabled=true;out.textContent='送っています…';
-  try{const r=await jsonp(SHELF_SUBMIT_ENDPOINT,{type:'shelfSubmit',ids:eps.map(e=>e.id).join(','),title:s.title||'',description:s.description||'',note:note.value,nick:nick.value,publish:pub.checked?'1':'',website2:hp.value});out.textContent=r&&r.ok?`${r.message}（受付番号 ${r.receiptId}）`:((r&&r.message)||'送れませんでした。');if(!(r&&r.ok))go.disabled=false;}
+  try{const r=await jsonp(SHELF_SUBMIT_ENDPOINT,{type:'shelfSubmit',ids:eps.map(e=>e.id).join(','),title:s.title||'',description:s.description||'',note:note.value,nick:nick.value,publish:pub.checked?'1':'',website2:hp.value});if(r&&r.ok&&r.status==='PUBLIC')refreshSharedLive();out.textContent=r&&r.ok?`${r.status==='PUBLIC'?'受け付けました。「みんなの蔵書」に並びました':r.message}（受付番号 ${r.receiptId}）`:((r&&r.message)||'送れませんでした。');if(!(r&&r.ok))go.disabled=false;}
   catch{out.textContent='送れませんでした。通信状態を確かめて、もう一度お試しください。';go.disabled=false;}});
  box.append(note,nick,pubw,hp,go,out);shelfDialog.append(box);box.scrollIntoView({block:'start'});
 }
@@ -177,14 +177,23 @@ shelfButton.addEventListener('click',openShelf);shelfButton2.addEventListener('c
 const sharedButton=node('button','🗂 みんなの蔵書','shelf-open shelf-open-shared');sharedButton.type='button';shelfButton.after(sharedButton);
 const sharedDialog=node('dialog',undefined,'shelf-dialog');sharedDialog.setAttribute('aria-labelledby','shared-title');document.body.append(sharedDialog);
 let sharedShelves=[];
-fetch('./shelves.json',{cache:'no-store'}).then(r=>r.ok?r.json():{shelves:[]}).then(j=>{sharedShelves=Array.isArray(j.shelves)?j.shelves:[];sharedButton.textContent=`🗂 みんなの蔵書（${sharedShelves.length}）`;}).catch(()=>{});
-sharedButton.addEventListener('click',()=>{sharedDialog.replaceChildren();const close=node('button','×','close');close.type='button';close.setAttribute('aria-label','みんなの蔵書を閉じる');close.addEventListener('click',()=>sharedDialog.close());
+const setSharedShelves=(list)=>{sharedShelves=list;sharedButton.textContent=`🗂 みんなの蔵書（${sharedShelves.length}）`;};
+fetch('./shelves.json',{cache:'no-store'}).then(r=>r.ok?r.json():{shelves:[]}).then(j=>{if(!sharedLive)setSharedShelves(Array.isArray(j.shelves)?j.shelves:[]);}).catch(()=>{});
+// 2026-11-29 管理人の希望「30分も掛けずに直ぐに反映」: shelves.json（自動取り込み・実際は数時間おき）を待たず、
+// みんなの蔵書を開いた時と推薦を送った直後に、本番GAS（type=shelfPublic・読むだけ）から今の一覧を取り直す。失敗したら shelves.json のまま。
+// ページを開くたびには問い合わせない（GASへのアクセスを必要な時だけに抑える）。
+let sharedLive=false;
+async function refreshSharedLive(){try{const j=await jsonp(SHELF_SUBMIT_ENDPOINT,{type:'shelfPublic'});if(!j||j.ok!==true||!Array.isArray(j.shelves))return;
+ const list=j.shelves.filter(x=>/^SH-\d{14}-\d{3}$/.test(x&&x.id)).map(x=>({id:x.id,date:/^\d{4}-\d{2}-\d{2}$/.test(x.date)?x.date:'',title:String(x.title||'').slice(0,60),description:String(x.description||'').slice(0,300),nick:String(x.nick||'').slice(0,30),ids:[...new Set((x.ids||[]).filter(id=>/^EP-\d{5}$/.test(id)))].slice(0,50)})).filter(x=>x.ids.length).sort((a,b)=>b.date.localeCompare(a.date)||b.id.localeCompare(a.id));
+ sharedLive=true;setSharedShelves(list);}catch(e){}}
+function showSharedDialog(){sharedDialog.replaceChildren();const close=node('button','×','close');close.type='button';close.setAttribute('aria-label','みんなの蔵書を閉じる');close.addEventListener('click',()=>sharedDialog.close());
  const h=node('h2','🗂 みんなの蔵書');h.id='shared-title';sharedDialog.append(close,h,node('p','朝リスが作って「載せる」を選んで送った蔵書です。開くと、回の一覧と配信先リンクが見られます。自分の蔵書は「📚 わたしの蔵書」→「📮 朝リスに推薦する」で「みんなの蔵書に載せる」を選んで送れます。','detail-meta'));
  if(!sharedShelves.length)sharedDialog.append(node('p','まだありません。最初の1冊をお待ちしています。','empty'));
  const list=node('ul',undefined,'shared-list');
  for(const x of sharedShelves){const li=node('li'),a=node('a',x.title||'（無題の蔵書）');a.href='#'+encodeShare({title:x.title,description:x.description,ids:x.ids});a.addEventListener('click',(ev)=>{sharedDialog.close();if(location.hash===a.getAttribute('href')){ev.preventDefault();renderShared();}});
   li.append(a,node('small',[x.nick?`${x.nick} さん`:'',`${x.ids.length}回`,x.date].filter(Boolean).join(' · '),'detail-meta'));if(x.description)li.append(node('p',x.description));list.append(li);}
- sharedDialog.append(list);sharedDialog.showModal();});
+ sharedDialog.append(list);if(!sharedDialog.open)sharedDialog.showModal();}
+sharedButton.addEventListener('click',()=>{showSharedDialog();refreshSharedLive().then(()=>{if(sharedDialog.open)showSharedDialog();});});
 // ===== 共有URLで開いたとき: 共有された蔵書カードを出す（アカウント不要。この端末には保存しない）=====
 async function renderShared(){
  const data=decodeShare(location.hash);const old=$('shared');if(old)old.remove();if(!data)return;
