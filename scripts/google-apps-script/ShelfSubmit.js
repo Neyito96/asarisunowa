@@ -46,7 +46,7 @@ function shelfSubmit_(sub) {
     sh.appendRow([id, now, pub ? '公開' : '承認待ち', x.ids.join(' '), x.ids.length, x.title, x.description, x.note, x.nick, x.key, x.publish && x.blocked ? '自動公開せず: ' + x.blocked : '', x.spotify ? '希望' : '', '', '']);
     SpreadsheetApp.flush();
     if (posuRows(sh, SHELF_H_.length).filter(function (r) { return r[0] === id; }).length !== 1) return { ok: false, errors: ['NOT_SAVED'], message: SHELF_ERROR_TEXT_.NOT_SAVED };
-    if (pub) return { ok: true, status: 'PUBLIC', receiptId: id, count: x.ids.length, message: '受け付けました。30分ほどで「みんなの蔵書」に並びます' };
+    if (pub) return { ok: true, status: 'PUBLIC', receiptId: id, count: x.ids.length, message: '受け付けました。「みんなの蔵書」に並びました' };   // 蔵の画面は送った直後にこの一覧を取り直す（2026-11-29）
     return { ok: true, status: 'PENDING', receiptId: id, count: x.ids.length, message: x.publish ? '受け付けました。題名・説明・ニックネームにURLや連絡先らしきものがあるため、管理人が確認してから載せます' : '受け付けました。管理人が確認してから、テーマ選びやプレイリストの参考にします' };
   } finally { lock.releaseLock(); }
 }
