@@ -1,11 +1,18 @@
 {
- "generatedAt": "2026-11-28T12:20:53.471Z",
+ "generatedAt": "2026-11-29T02:38:33.135Z",
  "source": "open.spotify.com（埋め込み＋番組ページ）",
  "shows": {
   "ニュースの現場から": {
    "showId": "392h0MYfvMTndEVzf2cOvC",
    "count": 51,
    "episodes": [
+    {
+     "id": "7JGGD2PKatQqgrU2l5lyr7",
+     "url": "https://open.spotify.com/episode/7JGGD2PKatQqgrU2l5lyr7",
+     "title": "高市内閣、相次ぐ閣僚スキャンダルの背景に… 林尚行・元政治部長の新シリーズです（大阪目線 #13）",
+     "date": "2026-11-28",
+     "durationMs": 3530095
+    },
     {
      "id": "6gugz5PSPNkhLJ9dMixwnf",
      "url": "https://open.spotify.com/episode/6gugz5PSPNkhLJ9dMixwnf",
@@ -348,13 +355,6 @@
      "title": "その見た目、小型ねぶたと呼ばれ…還暦超え男性記者のヘアドネ挑戦記",
      "date": "2026-10-11",
      "durationMs": 2552985
-    },
-    {
-     "id": "4NTqv6Dgv53t9hSFYSJW0y",
-     "url": "https://open.spotify.com/episode/4NTqv6Dgv53t9hSFYSJW0y",
-     "title": "（大阪目線#6）共産が支援する町長がかじをとる町は　 「天王山」の地、二分する選挙",
-     "date": "2026-10-10",
-     "durationMs": 4506884
     },
     {
      "id": "1vVhoMqsDDYUmpajbMtF82",
@@ -2122,6 +2122,13 @@
    "count": 49,
    "episodes": [
     {
+     "id": "5bX9FTIGAbvlsTmzuuzFqx",
+     "url": "https://open.spotify.com/episode/5bX9FTIGAbvlsTmzuuzFqx",
+     "title": "（日曜版）声の大きさって大事だな",
+     "date": "2026-11-28",
+     "durationMs": 7529710
+    },
+    {
      "id": "0eXAOS9m5QLsylyzAVxiLt",
      "url": "https://open.spotify.com/episode/0eXAOS9m5QLsylyzAVxiLt",
      "title": "（ノーミライ#14）ごじゃな悩みはひと匙のカレーのごとし、というお話",
@@ -2456,13 +2463,6 @@
      "title": "（1on1）コンゴ民主共和国、ナミビア　アフリカの話をしよう・中編　今泉奏さん",
      "date": "2026-09-28",
      "durationMs": 3421224
-    },
-    {
-     "id": "2WxZibRgjEvk20aphndugn",
-     "url": "https://open.spotify.com/episode/2WxZibRgjEvk20aphndugn",
-     "title": "（1on1）カボベルデ、カメルーン　アフリカの話をしよう・前編　今泉奏さん",
-     "date": "2026-09-27",
-     "durationMs": 4156001
     }
    ]
   }

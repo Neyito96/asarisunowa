@@ -1,19 +1,35 @@
 {
  "summary": {
-  "generatedAt": "2026-11-28T12:26:08.954Z",
-  "spotifyGeneratedAt": "2026-11-28T12:20:53.471Z",
-  "ledgerRows": 6168,
-  "ledgerSpotifyEmpty": 10,
-  "verified": 0,
+  "generatedAt": "2026-11-29T02:43:51.937Z",
+  "spotifyGeneratedAt": "2026-11-29T02:38:33.135Z",
+  "ledgerRows": 6170,
+  "ledgerSpotifyEmpty": 12,
+  "verified": 2,
   "counts": {
-   "VERIFIED_SAME": 272,
-   "NO_ROW": 15,
+   "VERIFIED": 2,
+   "VERIFIED_SAME": 271,
+   "NO_ROW": 14,
    "CANDIDATE": 58,
    "HOLD": 1
   },
   "emptyNotInSpotifyList": 1
  },
- "verified": [],
+ "verified": [
+  {
+   "ep": "EP-06794",
+   "url": "https://open.spotify.com/episode/7JGGD2PKatQqgrU2l5lyr7",
+   "show": "ニュースの現場から",
+   "title": "高市内閣、相次ぐ閣僚スキャンダルの背景に… 林尚行・元政治部長の新シリーズです（大阪目線 #13）",
+   "spotifyDate": "2026-11-28"
+  },
+  {
+   "ep": "EP-06795",
+   "url": "https://open.spotify.com/episode/5bX9FTIGAbvlsTmzuuzFqx",
+   "show": "ドーナツ",
+   "title": "（日曜版）声の大きさって大事だな",
+   "spotifyDate": "2026-11-28"
+  }
+ ],
  "others": [
   {
    "show": "ニュースの現場から",
@@ -756,6 +772,24 @@
    "status": "CANDIDATE",
    "reason": "題名・日付は一致・長さが合わない",
    "spotifyUrl": "https://open.spotify.com/episode/5fvth1BrDjRu6KDjnBoOVl"
+  },
+  {
+   "ep": "EP-06794",
+   "show": "ニュースの現場から",
+   "title": "高市内閣、相次ぐ閣僚スキャンダルの背景に… 林尚行・元政治部長の新シリーズです（大阪目線 #13）",
+   "published": "2026/11/29 04:00",
+   "status": "VERIFIED",
+   "reason": "番組ID・題名・日付・長さが一致",
+   "spotifyUrl": "https://open.spotify.com/episode/7JGGD2PKatQqgrU2l5lyr7"
+  },
+  {
+   "ep": "EP-06795",
+   "show": "ドーナツ",
+   "title": "（日曜版）声の大きさって大事だな",
+   "published": "2026/11/29 04:00",
+   "status": "VERIFIED",
+   "reason": "番組ID・題名・日付・長さが一致",
+   "spotifyUrl": "https://open.spotify.com/episode/5bX9FTIGAbvlsTmzuuzFqx"
   }
  ]
 }
