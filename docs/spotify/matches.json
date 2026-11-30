@@ -1,49 +1,19 @@
 {
  "summary": {
-  "generatedAt": "2026-11-30T03:03:04.997Z",
-  "spotifyGeneratedAt": "2026-11-30T02:57:41.705Z",
+  "generatedAt": "2026-11-30T14:32:57.928Z",
+  "spotifyGeneratedAt": "2026-11-30T14:27:30.494Z",
   "ledgerRows": 6175,
-  "ledgerSpotifyEmpty": 15,
-  "verified": 4,
+  "ledgerSpotifyEmpty": 11,
+  "verified": 0,
   "counts": {
-   "VERIFIED": 4,
-   "VERIFIED_SAME": 270,
+   "VERIFIED_SAME": 274,
    "NO_ROW": 13,
    "CANDIDATE": 59,
    "HOLD": 1
   },
   "emptyNotInSpotifyList": 1
  },
- "verified": [
-  {
-   "ep": "EP-06796",
-   "url": "https://open.spotify.com/episode/5ic0DJlU9UG1ZlkVZNBgCU",
-   "show": "ニュースの現場から",
-   "title": "（めくろう #208）動物の「つわり」　ずるいの道理　道路に政治家あり？",
-   "spotifyDate": "2026-11-29"
-  },
-  {
-   "ep": "EP-06798",
-   "url": "https://open.spotify.com/episode/1MHaaeBpirAUAecHeCoNFT",
-   "show": "ニュースの学校",
-   "title": "核兵器禁止条約・再検討会議",
-   "spotifyDate": "2026-11-29"
-  },
-  {
-   "ep": "EP-06797",
-   "url": "https://open.spotify.com/episode/3VbPPt93wPYkDY6jRatxqY",
-   "show": "MEDIA TALK",
-   "title": "（TMT #3）AIには「負けるが勝ち」　あなたにとっての死活問題は？（批評家 福嶋亮大さん／後編）",
-   "spotifyDate": "2026-11-29"
-  },
-  {
-   "ep": "EP-06799",
-   "url": "https://open.spotify.com/episode/42kpY9WID6MiZOyWbml2HF",
-   "show": "ドーナツ",
-   "title": "（1on1）著作権、AI時代の明日はどっちだ　赤田康和さん",
-   "spotifyDate": "2026-11-29"
-  }
- ],
+ "verified": [],
  "others": [
   {
    "show": "ニュースの現場から",
@@ -797,42 +767,6 @@
    "status": "CANDIDATE",
    "reason": "題名・日付は一致・長さが合わない",
    "spotifyUrl": "https://open.spotify.com/episode/5fvth1BrDjRu6KDjnBoOVl"
-  },
-  {
-   "ep": "EP-06796",
-   "show": "ニュースの現場から",
-   "title": "（めくろう #208）動物の「つわり」　ずるいの道理　道路に政治家あり？",
-   "published": "2026/11/30 04:00",
-   "status": "VERIFIED",
-   "reason": "番組ID・題名・日付・長さが一致",
-   "spotifyUrl": "https://open.spotify.com/episode/5ic0DJlU9UG1ZlkVZNBgCU"
-  },
-  {
-   "ep": "EP-06797",
-   "show": "MEDIA TALK",
-   "title": "（TMT #3）AIには「負けるが勝ち」　あなたにとっての死活問題は？（批評家 福嶋亮大さん／後編）",
-   "published": "2026/11/30 04:00",
-   "status": "VERIFIED",
-   "reason": "番組ID・題名・日付・長さが一致",
-   "spotifyUrl": "https://open.spotify.com/episode/3VbPPt93wPYkDY6jRatxqY"
-  },
-  {
-   "ep": "EP-06798",
-   "show": "ニュースの学校",
-   "title": "核兵器禁止条約・再検討会議",
-   "published": "2026/11/30 04:00",
-   "status": "VERIFIED",
-   "reason": "番組ID・題名・日付が一致・長さは番組ごとの一定差（Spotify版が約44秒短い）",
-   "spotifyUrl": "https://open.spotify.com/episode/1MHaaeBpirAUAecHeCoNFT"
-  },
-  {
-   "ep": "EP-06799",
-   "show": "ドーナツ",
-   "title": "（1on1）著作権、AI時代の明日はどっちだ　赤田康和さん",
-   "published": "2026/11/30 04:00",
-   "status": "VERIFIED",
-   "reason": "番組ID・題名・日付・長さが一致",
-   "spotifyUrl": "https://open.spotify.com/episode/42kpY9WID6MiZOyWbml2HF"
   },
   {
    "ep": "EP-06800",
