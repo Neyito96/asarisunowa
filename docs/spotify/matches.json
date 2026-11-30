@@ -1,19 +1,49 @@
 {
  "summary": {
-  "generatedAt": "2026-11-29T12:39:51.187Z",
-  "spotifyGeneratedAt": "2026-11-29T12:34:35.749Z",
-  "ledgerRows": 6170,
-  "ledgerSpotifyEmpty": 10,
-  "verified": 0,
+  "generatedAt": "2026-11-30T03:03:04.997Z",
+  "spotifyGeneratedAt": "2026-11-30T02:57:41.705Z",
+  "ledgerRows": 6175,
+  "ledgerSpotifyEmpty": 15,
+  "verified": 4,
   "counts": {
-   "VERIFIED_SAME": 273,
-   "NO_ROW": 14,
-   "CANDIDATE": 58,
+   "VERIFIED": 4,
+   "VERIFIED_SAME": 270,
+   "NO_ROW": 13,
+   "CANDIDATE": 59,
    "HOLD": 1
   },
   "emptyNotInSpotifyList": 1
  },
- "verified": [],
+ "verified": [
+  {
+   "ep": "EP-06796",
+   "url": "https://open.spotify.com/episode/5ic0DJlU9UG1ZlkVZNBgCU",
+   "show": "ニュースの現場から",
+   "title": "（めくろう #208）動物の「つわり」　ずるいの道理　道路に政治家あり？",
+   "spotifyDate": "2026-11-29"
+  },
+  {
+   "ep": "EP-06798",
+   "url": "https://open.spotify.com/episode/1MHaaeBpirAUAecHeCoNFT",
+   "show": "ニュースの学校",
+   "title": "核兵器禁止条約・再検討会議",
+   "spotifyDate": "2026-11-29"
+  },
+  {
+   "ep": "EP-06797",
+   "url": "https://open.spotify.com/episode/3VbPPt93wPYkDY6jRatxqY",
+   "show": "MEDIA TALK",
+   "title": "（TMT #3）AIには「負けるが勝ち」　あなたにとっての死活問題は？（批評家 福嶋亮大さん／後編）",
+   "spotifyDate": "2026-11-29"
+  },
+  {
+   "ep": "EP-06799",
+   "url": "https://open.spotify.com/episode/42kpY9WID6MiZOyWbml2HF",
+   "show": "ドーナツ",
+   "title": "（1on1）著作権、AI時代の明日はどっちだ　赤田康和さん",
+   "spotifyDate": "2026-11-29"
+  }
+ ],
  "others": [
   {
    "show": "ニュースの現場から",
@@ -111,6 +141,17 @@
    "ep": "EP-00093 EP-00686",
    "status": "HOLD",
    "reason": "同じ番組に同じ題名の行が複数"
+  },
+  {
+   "show": "報談",
+   "url": "https://open.spotify.com/episode/2QmYn80GxvqdPM1MUVLAga",
+   "title": "（カロリーオフ）「アラブ」の足並みがそろわない問題",
+   "spotifyDate": "2026-11-29",
+   "ep": "EP-06800",
+   "status": "CANDIDATE",
+   "reason": "題名・日付は一致・長さが合わない",
+   "same": false,
+   "gap": 59.32600000000002
   },
   {
    "show": "報談",
@@ -756,6 +797,51 @@
    "status": "CANDIDATE",
    "reason": "題名・日付は一致・長さが合わない",
    "spotifyUrl": "https://open.spotify.com/episode/5fvth1BrDjRu6KDjnBoOVl"
+  },
+  {
+   "ep": "EP-06796",
+   "show": "ニュースの現場から",
+   "title": "（めくろう #208）動物の「つわり」　ずるいの道理　道路に政治家あり？",
+   "published": "2026/11/30 04:00",
+   "status": "VERIFIED",
+   "reason": "番組ID・題名・日付・長さが一致",
+   "spotifyUrl": "https://open.spotify.com/episode/5ic0DJlU9UG1ZlkVZNBgCU"
+  },
+  {
+   "ep": "EP-06797",
+   "show": "MEDIA TALK",
+   "title": "（TMT #3）AIには「負けるが勝ち」　あなたにとっての死活問題は？（批評家 福嶋亮大さん／後編）",
+   "published": "2026/11/30 04:00",
+   "status": "VERIFIED",
+   "reason": "番組ID・題名・日付・長さが一致",
+   "spotifyUrl": "https://open.spotify.com/episode/3VbPPt93wPYkDY6jRatxqY"
+  },
+  {
+   "ep": "EP-06798",
+   "show": "ニュースの学校",
+   "title": "核兵器禁止条約・再検討会議",
+   "published": "2026/11/30 04:00",
+   "status": "VERIFIED",
+   "reason": "番組ID・題名・日付が一致・長さは番組ごとの一定差（Spotify版が約44秒短い）",
+   "spotifyUrl": "https://open.spotify.com/episode/1MHaaeBpirAUAecHeCoNFT"
+  },
+  {
+   "ep": "EP-06799",
+   "show": "ドーナツ",
+   "title": "（1on1）著作権、AI時代の明日はどっちだ　赤田康和さん",
+   "published": "2026/11/30 04:00",
+   "status": "VERIFIED",
+   "reason": "番組ID・題名・日付・長さが一致",
+   "spotifyUrl": "https://open.spotify.com/episode/42kpY9WID6MiZOyWbml2HF"
+  },
+  {
+   "ep": "EP-06800",
+   "show": "報談",
+   "title": "（カロリーオフ）「アラブ」の足並みがそろわない問題",
+   "published": "2026/11/30 04:00",
+   "status": "CANDIDATE",
+   "reason": "題名・日付は一致・長さが合わない",
+   "spotifyUrl": "https://open.spotify.com/episode/2QmYn80GxvqdPM1MUVLAga"
   }
  ]
 }

@@ -1,11 +1,18 @@
 {
- "generatedAt": "2026-11-29T12:34:35.749Z",
+ "generatedAt": "2026-11-30T02:57:41.705Z",
  "source": "open.spotify.com（埋め込み＋番組ページ）",
  "shows": {
   "ニュースの現場から": {
    "showId": "392h0MYfvMTndEVzf2cOvC",
    "count": 51,
    "episodes": [
+    {
+     "id": "5ic0DJlU9UG1ZlkVZNBgCU",
+     "url": "https://open.spotify.com/episode/5ic0DJlU9UG1ZlkVZNBgCU",
+     "title": "（めくろう #208）動物の「つわり」　ずるいの道理　道路に政治家あり？",
+     "date": "2026-11-29",
+     "durationMs": 3454678
+    },
     {
      "id": "7JGGD2PKatQqgrU2l5lyr7",
      "url": "https://open.spotify.com/episode/7JGGD2PKatQqgrU2l5lyr7",
@@ -350,13 +357,6 @@
      "durationMs": 2580538
     },
     {
-     "id": "6tL67fOeSnledxGupA0PnQ",
-     "url": "https://open.spotify.com/episode/6tL67fOeSnledxGupA0PnQ",
-     "title": "その見た目、小型ねぶたと呼ばれ…還暦超え男性記者のヘアドネ挑戦記",
-     "date": "2026-10-11",
-     "durationMs": 2552985
-    },
-    {
      "id": "1vVhoMqsDDYUmpajbMtF82",
      "url": "https://open.spotify.com/episode/1vVhoMqsDDYUmpajbMtF82",
      "title": "朝日新聞ポッドキャストを紹介する2分間の音声",
@@ -369,6 +369,13 @@
    "showId": "2uG9W6CnsaNi87AfSuGe8r",
    "count": 51,
    "episodes": [
+    {
+     "id": "1MHaaeBpirAUAecHeCoNFT",
+     "url": "https://open.spotify.com/episode/1MHaaeBpirAUAecHeCoNFT",
+     "title": "核兵器禁止条約・再検討会議",
+     "date": "2026-11-29",
+     "durationMs": 718605
+    },
     {
      "id": "17u2goit7ZGeg8Bf54N4PS",
      "url": "https://open.spotify.com/episode/17u2goit7ZGeg8Bf54N4PS",
@@ -713,13 +720,6 @@
      "durationMs": 941628
     },
     {
-     "id": "6SrfYkiP68MGEQ7esBSU6L",
-     "url": "https://open.spotify.com/episode/6SrfYkiP68MGEQ7esBSU6L",
-     "title": "ベネチア映画祭",
-     "date": "2026-09-10",
-     "durationMs": 552716
-    },
-    {
      "id": "23Q3UagtMmB8wwNgaFGF01",
      "url": "https://open.spotify.com/episode/23Q3UagtMmB8wwNgaFGF01",
      "title": "「ニュースの学校」はじまります！",
@@ -730,8 +730,15 @@
   },
   "報談": {
    "showId": "5Dt1uyQaJpM6hPV8aEMP3R",
-   "count": 49,
+   "count": 50,
    "episodes": [
+    {
+     "id": "2QmYn80GxvqdPM1MUVLAga",
+     "url": "https://open.spotify.com/episode/2QmYn80GxvqdPM1MUVLAga",
+     "title": "（カロリーオフ）「アラブ」の足並みがそろわない問題",
+     "date": "2026-11-29",
+     "durationMs": 1246674
+    },
     {
      "id": "5fvth1BrDjRu6KDjnBoOVl",
      "url": "https://open.spotify.com/episode/5fvth1BrDjRu6KDjnBoOVl",
@@ -1438,6 +1445,13 @@
    "count": 50,
    "episodes": [
     {
+     "id": "3VbPPt93wPYkDY6jRatxqY",
+     "url": "https://open.spotify.com/episode/3VbPPt93wPYkDY6jRatxqY",
+     "title": "（TMT #3）AIには「負けるが勝ち」　あなたにとっての死活問題は？（批評家 福嶋亮大さん／後編）",
+     "date": "2026-11-29",
+     "durationMs": 1980180
+    },
+    {
      "id": "0xK3KNcqRCreEeIe7pkeHC",
      "url": "https://open.spotify.com/episode/0xK3KNcqRCreEeIe7pkeHC",
      "title": "（記者サロン）「女性らしい」視点とは何か　イベント「ジェンダーを校閲する」を振り返ります",
@@ -1779,13 +1793,6 @@
      "title": "（制作会議 #112）「スポンジ」フォローお願いします！　GOODLIFEフェア、親もや企画も",
      "date": "2026-09-14",
      "durationMs": 3301244
-    },
-    {
-     "id": "2gp8FZyWlIwRYl0HJWgjER",
-     "url": "https://open.spotify.com/episode/2gp8FZyWlIwRYl0HJWgjER",
-     "title": "（MT）「新R25」がメディア運営を終了する件",
-     "date": "2026-09-13",
-     "durationMs": 1851440
     }
    ]
   },
@@ -2122,6 +2129,13 @@
    "count": 49,
    "episodes": [
     {
+     "id": "42kpY9WID6MiZOyWbml2HF",
+     "url": "https://open.spotify.com/episode/42kpY9WID6MiZOyWbml2HF",
+     "title": "（1on1）著作権、AI時代の明日はどっちだ　赤田康和さん",
+     "date": "2026-11-29",
+     "durationMs": 5855144
+    },
+    {
      "id": "5bX9FTIGAbvlsTmzuuzFqx",
      "url": "https://open.spotify.com/episode/5bX9FTIGAbvlsTmzuuzFqx",
      "title": "（日曜版）声の大きさって大事だな",
@@ -2456,13 +2470,6 @@
      "title": "（1on1）南アフリカ、ソマリランド　アフリカの話をしよう・後編　今泉奏さん",
      "date": "2026-09-29",
      "durationMs": 4523248
-    },
-    {
-     "id": "3cvLlVndARenikGerNNRhx",
-     "url": "https://open.spotify.com/episode/3cvLlVndARenikGerNNRhx",
-     "title": "（1on1）コンゴ民主共和国、ナミビア　アフリカの話をしよう・中編　今泉奏さん",
-     "date": "2026-09-28",
-     "durationMs": 3421224
     }
    ]
   }
