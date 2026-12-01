@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "version": "POSU-1",
- "generatedAt": "2026-11-30T23:43:15.905Z",
+ "generatedAt": "2026-12-01T12:13:37.821Z",
  "submitEnabled": true,
  "cards": [
   {
@@ -402,7 +402,18 @@
      "verifiedAt": "2026-11-17"
     }
    ],
-   "replies": [],
+   "replies": [
+    {
+     "title": "EP.50 神田さーん！ありがとうー！朝ポキで紹介してもらったよ",
+     "date": "2026-11-30",
+     "href": "https://open.spotify.com/episode/0bZLDjf3QXKn6zaCTpPyME?si=jOWg6LyUStWA_AUPvtXzmA&utm_source=copy-link",
+     "library": false,
+     "epId": "",
+     "verifiedAt": "2026-12-01",
+     "program": "ポッドキャスト茶会",
+     "relation": "ポすすめ返し（ポすすめを受けて番組が配信した回）"
+    }
+   ],
    "specials": []
   },
   {
