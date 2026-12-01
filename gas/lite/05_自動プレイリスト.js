@@ -1080,6 +1080,23 @@ function syncOneAutoPlaylist_(rule, token, episodeCache) {
   }
 }
 
+// syncOneAutoPlaylist_ が呼んでいたが、本番にも GitHub にも定義が無かった（2026-12-01 発見）。
+// そのため一緒新聞・とよひで・キノドウガの時計は、新しい回が見つかった日にだけ、回を足す前に止まっていた。
+// ほかの経路（自動更新V1・テーマ確認）と同じく、足した回のいちばん新しい配信日を作業台のF列（最終更新日）へ書く。
+// 回の追加はもう済んでいるので、日付の書き込みに失敗しても止めずに記録だけ残す。
+function prepareAutoLatestDateReflectionV1_(rule) {
+  return { playlistId: rule && rule.playlistId };
+}
+function reflectAddedAutoLatestDateV1_(rule, addedEpisodes, context) {
+  const date = getLatestReleaseDate_(addedEpisodes || []);
+  if (!date) return;
+  try {
+    updatePlaylistLatestDate_(rule.playlistId, date);
+  } catch (e) {
+    Logger.log("最終更新日の書き込みを見送り: " + rule.playlistId + " " + (e && e.message || e));
+  }
+}
+
 // ---- PlaylistAutoDryRun.js ----
 function otaMasahikoExistingPlaylistAuditClassification_(
   classification,

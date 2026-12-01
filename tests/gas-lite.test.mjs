@@ -63,3 +63,11 @@ test('残したすべての関数の中身は、元の67ファイルと軽量版
   assert.ok(fns.length > 400, '関数が少なすぎる: ' + fns.length);
   for (const n of [...ROOTS, ...fns]) assert.equal(vm.runInContext(`${n}.toString()`, b), vm.runInContext(`${n}.toString()`, a), n);
 });
+
+test('毎日の仕組みで呼ぶ「名前_(…)」の命令は、すべてどこかに書かれている（2026-12-01 定義の無い命令で時計が止まっていた）', () => {
+  const { kept } = build();
+  const names = new Set(); for (const [f, s] of srcFiles()) for (const d of splitDecls(f, s)) names.add(d.name);
+  const missing = new Set();
+  for (const d of kept) for (const m of d.body.replace(/\/\/.*$/gm, '').replace(/\/(?![*\/])(?:\\.|\[(?:\\.|[^\]\\])*\]|[^\/\\\n])+\/[gimsuy]*/g, '').matchAll(/(?<![\w.$])([A-Za-z_$][\w$]*_)\s*\(/g)) if (!names.has(m[1])) missing.add(d.name + ' → ' + m[1]);
+  assert.deepEqual([...missing], []);
+});
