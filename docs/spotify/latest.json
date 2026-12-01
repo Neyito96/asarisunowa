@@ -1,11 +1,18 @@
 {
- "generatedAt": "2026-11-30T14:27:30.494Z",
+ "generatedAt": "2026-12-01T10:11:48.793Z",
  "source": "open.spotify.com（埋め込み＋番組ページ）",
  "shows": {
   "ニュースの現場から": {
    "showId": "392h0MYfvMTndEVzf2cOvC",
    "count": 51,
    "episodes": [
+    {
+     "id": "4vYdnT8qZoUCPj9G5quKn4",
+     "url": "https://open.spotify.com/episode/4vYdnT8qZoUCPj9G5quKn4",
+     "title": "（認知症とともに）うちのトイレはどこ？　母のSOSに息子が出した答えは",
+     "date": "2026-11-30",
+     "durationMs": 2092249
+    },
     {
      "id": "5ic0DJlU9UG1ZlkVZNBgCU",
      "url": "https://open.spotify.com/episode/5ic0DJlU9UG1ZlkVZNBgCU",
@@ -350,13 +357,6 @@
      "durationMs": 2099976
     },
     {
-     "id": "3CiyJP1SJGtxCYA3Q8tawn",
-     "url": "https://open.spotify.com/episode/3CiyJP1SJGtxCYA3Q8tawn",
-     "title": "（地球会議 #2）認知症1千万人の時代…超高齢化社会の日本　AIの登場でどう変化？",
-     "date": "2026-10-12",
-     "durationMs": 2580538
-    },
-    {
      "id": "1vVhoMqsDDYUmpajbMtF82",
      "url": "https://open.spotify.com/episode/1vVhoMqsDDYUmpajbMtF82",
      "title": "朝日新聞ポッドキャストを紹介する2分間の音声",
@@ -369,6 +369,13 @@
    "showId": "2uG9W6CnsaNi87AfSuGe8r",
    "count": 51,
    "episodes": [
+    {
+     "id": "6gncztOCmraOaJVKqCo8os",
+     "url": "https://open.spotify.com/episode/6gncztOCmraOaJVKqCo8os",
+     "title": "COP31の決裂",
+     "date": "2026-11-30",
+     "durationMs": 845574
+    },
     {
      "id": "1MHaaeBpirAUAecHeCoNFT",
      "url": "https://open.spotify.com/episode/1MHaaeBpirAUAecHeCoNFT",
@@ -711,13 +718,6 @@
      "title": "中部電力の浜岡原発データ不正問題",
      "date": "2026-09-14",
      "durationMs": 685174
-    },
-    {
-     "id": "2eDzQhTIFuNmdv3C0DGRv1",
-     "url": "https://open.spotify.com/episode/2eDzQhTIFuNmdv3C0DGRv1",
-     "title": "学習指導要領",
-     "date": "2026-09-13",
-     "durationMs": 941628
     },
     {
      "id": "23Q3UagtMmB8wwNgaFGF01",
@@ -1089,6 +1089,13 @@
    "count": 50,
    "episodes": [
     {
+     "id": "7klcaLhU5P1zoJBrBKcU3Y",
+     "url": "https://open.spotify.com/episode/7klcaLhU5P1zoJBrBKcU3Y",
+     "title": "（バスケ #55 ウインターカップ男子）シード校の初戦、どこも激戦の予感　注目は福岡第一VS.土浦日大",
+     "date": "2026-11-30",
+     "durationMs": 2564110
+    },
+    {
      "id": "1Qn0mef6FG1ttDwOrAF2US",
      "url": "https://open.spotify.com/episode/1Qn0mef6FG1ttDwOrAF2US",
      "title": "（フィギュア #39）りくりゅうに直撃　「ありがとうツアー」で見せたいカップル競技の魅力",
@@ -1430,13 +1437,6 @@
      "title": "（相撲）若隆景4年ぶりV、3兄弟の末っ子　幕下転落から復活…故郷・福島もわいた #2293",
      "date": "2026-07-03",
      "durationMs": 3535379
-    },
-    {
-     "id": "74ngfkIDR2NGucds0VVhtX",
-     "url": "https://open.spotify.com/episode/74ngfkIDR2NGucds0VVhtX",
-     "title": "（サッカーW杯）試合巧者ブラジルの壁、最後に響いた南野・三笘の不在　まだまだ強くなれる",
-     "date": "2026-06-30",
-     "durationMs": 2720911
     }
    ]
   },
@@ -2129,6 +2129,13 @@
    "count": 49,
    "episodes": [
     {
+     "id": "5McWbYqtOJPHEKaDWt8KW6",
+     "url": "https://open.spotify.com/episode/5McWbYqtOJPHEKaDWt8KW6",
+     "title": "（ポすすめ）雨雲ラジオ",
+     "date": "2026-11-30",
+     "durationMs": 2191244
+    },
+    {
      "id": "42kpY9WID6MiZOyWbml2HF",
      "url": "https://open.spotify.com/episode/42kpY9WID6MiZOyWbml2HF",
      "title": "（1on1）著作権、AI時代の明日はどっちだ　赤田康和さん",
@@ -2463,13 +2470,6 @@
      "title": "（よりみち）18歳の偏差値が全て？　学歴ネタ動画から考える、低学歴社会ニッポン　スナックよりみ知10月号）",
      "date": "2026-09-30",
      "durationMs": 4992819
-    },
-    {
-     "id": "0i0dEzlHNh4SPkHviIqB23",
-     "url": "https://open.spotify.com/episode/0i0dEzlHNh4SPkHviIqB23",
-     "title": "（1on1）南アフリカ、ソマリランド　アフリカの話をしよう・後編　今泉奏さん",
-     "date": "2026-09-29",
-     "durationMs": 4523248
     }
    ]
   }
