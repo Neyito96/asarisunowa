@@ -15,7 +15,7 @@
 | GAS | 朝リスの輪 GAS配達係 | 1jVW5I… | GitHub→本番GASの自動配達・起動係（Kicker・2026-11-25設置） | GCPプロジェクト番号・トリガー再設置（DELIVERY_INSTALL_HOURLY・K2_トリガー設置）。スクリプトプロパティの GITHUB_TOKEN は残る |
 | GAS | 概要欄清掃ロボ（COPY / V2作業用） | 1C3kV3… | 清掃・監査。中の RX Webアプリが毎朝の台帳→蔵の同期の読み出し口 | トリガー再設置 |
 | GAS | V2収蔵ボット COPY | 1qVI_… | 収蔵の試験 | 要否を確認 |
-| GAS | 朝ポキ｜本番ロボGAS（新着 6:41 取り込み） | 1Ywoel… | 毎朝の新着取り込み | トリガー再設置。止まると新着が載らない |
+| GAS | 朝ポキ｜本番ロボGAS（配信先URL補完 P18/P19） | 1Ywoel… | 配信先URLの候補探し（※2026-12-01訂正: 6:41 の新着取り込みは「V2収蔵ボット」の P25V2_D1_日次実行） | トリガー再設置。コードの控えは GAS控え係が gas/backup/honban-robot/ に作る |
 | GCP | asarisunowa-delivery | 番号 4270… | 配達係の Apps Script API・同意画面 | 新アカウントで作り直すか、所有者を追加 |
 | Spotify | 開発者アプリ・プレイリストの持ち主 | — | プレイリストの自動更新 | Google とは別。#493 第3段 |
 | GitHub | リポジトリ・Pages・Actions | Neyito96/asarisunowa | サイトと自動処理 | Google とは別。#493 第1段（Organization） |
