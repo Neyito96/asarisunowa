@@ -27,7 +27,7 @@ https://neyito96.github.io/asarisunowa/  （田・蔵・宇宙・星読み・FAQ
 - **配信先リンク探し**: Amazon・Spotify の新着リンク（GitHub Actions・朝と昼）
 - **プレイリスト**: 投稿受付・自動更新・テーマ別（本番GAS「朝リスの輪 プレイリスト投稿受付」）
 - **GASのコードの配達**: GitHub の `scripts/google-apps-script/` を、毎時「GAS配達係」が本番GASへ届ける（手で貼らない）
-- **GASのコードの控え**: 本番で動いているGAS（本番ロボGAS・投稿受付・配達係ほか）のコードを、毎朝4時ごろ「GAS控え係」が読んで `gas/backup/` へ PR で控える（本番は変えない）
+- **GASのコードの控え**: GitHub に控えの無い本番GAS（本番ロボGAS など）のコードを、毎朝4時ごろ「GAS控え係」が読んで `gas/backup/` へ PR で控える（本番は変えない）
 - **星読み**: 投票は本番GASが受け、30分ごとに `public/minna/votes.json` へ集計
 
 ## 3. フォルダの地図

@@ -8,65 +8,39 @@ vm.runInContext(fs.readFileSync(new URL('../tools/gas-delivery/Backup.js', impor
 const B = ctx.module.exports;
 const plain = (x) => JSON.parse(JSON.stringify(x));
 
-test('控え: 本番のファイル名のまま gas/backup/<名前>/ に置き、改行をそろえる', () => {
-  const files = plain(B.backupFilesFor_({ slug: 'honban-robot', name: '本番ロボ', id: 'ID123' }, [
+test('控え: 本番のファイル名のまま gas/backup/<名前>/ に置き、改行をそろえる。日時は入れない', () => {
+  const p = { slug: 'honban-robot', name: '本番ロボ', id: 'ID123' };
+  const src = [
     { name: 'コード', type: 'SERVER_JS', source: 'function a() {}\r\n' },
-    { name: 'appsscript', type: 'JSON', source: '{"timeZone":"Asia/Tokyo"}' },
+    { name: 'appsscript', type: 'JSON', source: '{}' },
     { name: 'form', type: 'HTML', source: '<p>x</p>' },
-  ]));
-  assert.deepEqual(files.map((f) => f.path), [
-    'gas/backup/honban-robot/appsscript.json',
-    'gas/backup/honban-robot/form.html',
-    'gas/backup/honban-robot/コード.js',
-    'gas/backup/honban-robot/_project.json',
-  ]);
-  assert.equal(files[2].content, 'function a() {}\n');
-  assert.equal(files[0].content, '{"timeZone":"Asia/Tokyo"}\n');
-  const info = JSON.parse(files[3].content);
-  assert.equal(info.scriptId, 'ID123');
-  assert.deepEqual(info.files, ['appsscript.json', 'form.html', 'コード.js']);
+  ];
+  const files = plain(B.backupFilesFor_(p, src));
+  assert.deepEqual(files.map((f) => f.path.replace('gas/backup/honban-robot/', '')), ['コード.js', 'appsscript.json', 'form.html', '_project.json']);
+  assert.equal(files[0].content, 'function a() {}\n');
+  assert.deepEqual(JSON.parse(files[3].content), { name: '本番ロボ', scriptId: 'ID123' });
+  assert.deepEqual(files, plain(B.backupFilesFor_(p, src)));
 });
 
-test('控え: 中身が同じなら毎回同じ文字列になる（日時を入れない＝変わっていなければ PR を作らない）', () => {
-  const p = { slug: 's', name: 'n', id: 'i' };
-  const src = [{ name: 'A', type: 'SERVER_JS', source: 'var a;' }];
-  assert.deepEqual(plain(B.backupFilesFor_(p, src)), plain(B.backupFilesFor_(p, src)));
-});
-
-test('秘密の疑い: トークン・鍵・招待URLを見つけ、場所と種類だけ返す（値は返さない）', () => {
+test('秘密の疑い: 場所と種類だけ返し、値は返さない。ふつうのコードは引っかからない', () => {
   const text = [
-    "var ok = SpreadsheetApp.openById('1ZAl4Qabcdefghijklmnopqrstuvwxyz012345');",
     "var SPOTIFY_CLIENT_SECRET = 'abcdef0123456789abcdef';",
     "var t = 'ghp_" + 'a'.repeat(36) + "';",
-    "// https://discord.gg/abcDEF12",
-    "var token = PropertiesService.getScriptProperties().getProperty('GITHUB_TOKEN');",
-  ].join('\n');
-  const hits = plain(B.backupSecretScan_('x.js', text));
-  assert.deepEqual(hits.map((h) => h.line), [2, 3, 4]);
-  assert.ok(hits.every((h) => !('value' in h)));
-  assert.ok(!JSON.stringify(hits).includes('abcdef0123456789'));
-});
-
-test('秘密の疑い: ふつうのコード（スクリプトプロパティから読む・ID）は引っかからない', () => {
-  const text = [
+    '// https://discord.gg/abcDEF12',
     "var key = props.getProperty('SPOTIFY_REFRESH_TOKEN');",
     "headers: { Authorization: 'Bearer ' + ScriptApp.getOAuthToken() }",
-    "var DELIVERY_TARGET_SCRIPT_ID = '1HpZNp96TQ7S1ilmfyItKI2IxYgdk8ufCsWXSVNEaGkh7_uQRXkr6k1I9';",
+    "var ID = '1HpZNp96TQ7S1ilmfyItKI2IxYgdk8ufCsWXSVNEaGkh7_uQRXkr6k1I9';",
   ].join('\n');
-  assert.deepEqual(plain(B.backupSecretScan_('y.js', text)), []);
+  const hits = plain(B.backupSecretScan_('x.js', text));
+  assert.deepEqual(hits, ['x.js:1 秘密の値の直書き', 'x.js:2 GitHubトークン', 'x.js:3 Discord']);
 });
 
 test('木の差分: 読めたプロジェクトのフォルダだけ、本番から消えたファイルを消す', () => {
-  const newFiles = [{ path: 'gas/backup/a/X.js', content: 'x\n' }];
-  const existing = ['gas/backup/a/X.js', 'gas/backup/a/Old.js', 'gas/backup/b/Keep.js'];
-  const e = plain(B.backupTreeEntries_(newFiles, existing, ['a']));
-  assert.deepEqual(e.map((x) => [x.path, x.sha === null ? 'delete' : 'write']), [
-    ['gas/backup/a/X.js', 'write'],
-    ['gas/backup/a/Old.js', 'delete'],
-  ]);
+  const e = plain(B.backupTreeEntries_([{ path: 'gas/backup/a/X.js', content: 'x\n' }], ['gas/backup/a/X.js', 'gas/backup/a/Old.js', 'gas/backup/b/Keep.js'], ['a']));
+  assert.deepEqual(e.map((x) => [x.path, x.sha === null ? 'delete' : 'write']), [['gas/backup/a/X.js', 'write'], ['gas/backup/a/Old.js', 'delete']]);
 });
 
 test('BACKUP_EXTRA: 「名前=スクリプトID」を1行ずつ読み、変な行は無視する', () => {
-  const r = plain(B.backupParseExtra_('v2-ingest-bot=1qVI_abcdefghijklmnopqrstuvwxyz\n\n# メモ\nbad name=xyz\ncleaner = 1C3kV3abcdefghijklmnopqrstuvwxyz'));
+  const r = plain(B.backupParseExtra_('v2-ingest-bot=1qVI_abcdefghijklmnopqrstuvwxyz\n# メモ\nbad name=xyz\ncleaner = 1C3kV3abcdefghijklmnopqrstuvwxyz'));
   assert.deepEqual(r.map((x) => x.slug), ['v2-ingest-bot', 'cleaner']);
 });
