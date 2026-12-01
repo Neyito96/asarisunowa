@@ -1,11 +1,18 @@
 {
- "generatedAt": "2026-12-01T10:11:48.793Z",
+ "generatedAt": "2026-12-01T21:57:41.780Z",
  "source": "open.spotify.com（埋め込み＋番組ページ）",
  "shows": {
   "ニュースの現場から": {
    "showId": "392h0MYfvMTndEVzf2cOvC",
    "count": 51,
    "episodes": [
+    {
+     "id": "4UNthp62NhN2jDanusg5ce",
+     "url": "https://open.spotify.com/episode/4UNthp62NhN2jDanusg5ce",
+     "title": "（World Insight #9）中国にも「トー横」が？　社会の「切れ端」を自称する若者たち",
+     "date": "2026-12-01",
+     "durationMs": 3383406
+    },
     {
      "id": "4vYdnT8qZoUCPj9G5quKn4",
      "url": "https://open.spotify.com/episode/4vYdnT8qZoUCPj9G5quKn4",
@@ -350,13 +357,6 @@
      "durationMs": 2659912
     },
     {
-     "id": "0s5PL1M5UgV2i8otfmx8ul",
-     "url": "https://open.spotify.com/episode/0s5PL1M5UgV2i8otfmx8ul",
-     "title": "（GLOBE）たたかう図書館　本を守り、記憶をつなぎ、街をつくる",
-     "date": "2026-10-13",
-     "durationMs": 2099976
-    },
-    {
      "id": "1vVhoMqsDDYUmpajbMtF82",
      "url": "https://open.spotify.com/episode/1vVhoMqsDDYUmpajbMtF82",
      "title": "朝日新聞ポッドキャストを紹介する2分間の音声",
@@ -369,6 +369,13 @@
    "showId": "2uG9W6CnsaNi87AfSuGe8r",
    "count": 51,
    "episodes": [
+    {
+     "id": "3lZkRvCP9hb142LCUBoNfd",
+     "url": "https://open.spotify.com/episode/3lZkRvCP9hb142LCUBoNfd",
+     "title": "アンソロピック",
+     "date": "2026-12-01",
+     "durationMs": 752789
+    },
     {
      "id": "6gncztOCmraOaJVKqCo8os",
      "url": "https://open.spotify.com/episode/6gncztOCmraOaJVKqCo8os",
@@ -711,13 +718,6 @@
      "title": "フーシ",
      "date": "2026-09-15",
      "durationMs": 836100
-    },
-    {
-     "id": "34ripPiMJLLneyOJ6MM8Q7",
-     "url": "https://open.spotify.com/episode/34ripPiMJLLneyOJ6MM8Q7",
-     "title": "中部電力の浜岡原発データ不正問題",
-     "date": "2026-09-14",
-     "durationMs": 685174
     },
     {
      "id": "23Q3UagtMmB8wwNgaFGF01",
@@ -1089,6 +1089,13 @@
    "count": 50,
    "episodes": [
     {
+     "id": "52Ds4gXy3qsvgCyae8D4h3",
+     "url": "https://open.spotify.com/episode/52Ds4gXy3qsvgCyae8D4h3",
+     "title": "（バスケ #56 ウインターカップ女子）選手層厚い京都精華、攻めるディフェンス大阪薫英　今年の展望は",
+     "date": "2026-12-01",
+     "durationMs": 2322131
+    },
+    {
      "id": "7klcaLhU5P1zoJBrBKcU3Y",
      "url": "https://open.spotify.com/episode/7klcaLhU5P1zoJBrBKcU3Y",
      "title": "（バスケ #55 ウインターカップ男子）シード校の初戦、どこも激戦の予感　注目は福岡第一VS.土浦日大",
@@ -1430,13 +1437,6 @@
      "title": "（バスケ・Ｗ杯アジア予選）速攻いかせた中国戦　怒濤のラスト、ミス響いた韓国戦  #2300",
      "date": "2026-07-10",
      "durationMs": 3565729
-    },
-    {
-     "id": "4MGRs1Xwli1jNIh72cKovO",
-     "url": "https://open.spotify.com/episode/4MGRs1Xwli1jNIh72cKovO",
-     "title": "（相撲）若隆景4年ぶりV、3兄弟の末っ子　幕下転落から復活…故郷・福島もわいた #2293",
-     "date": "2026-07-03",
-     "durationMs": 3535379
     }
    ]
   },
@@ -1444,6 +1444,13 @@
    "showId": "0yhef9ORZkUZs9ZeotdCSY",
    "count": 50,
    "episodes": [
+    {
+     "id": "2FRncwHDs67Z98cJXZeG68",
+     "url": "https://open.spotify.com/episode/2FRncwHDs67Z98cJXZeG68",
+     "title": "（サステナ）COP31で感じた熱気　「環境を仕事に」支えるジュゴン愛",
+     "date": "2026-12-01",
+     "durationMs": 4123188
+    },
     {
      "id": "3VbPPt93wPYkDY6jRatxqY",
      "url": "https://open.spotify.com/episode/3VbPPt93wPYkDY6jRatxqY",
@@ -1786,20 +1793,27 @@
      "title": "（MT）紙の書籍が復権しているかもしれない件",
      "date": "2026-09-20",
      "durationMs": 2145592
-    },
-    {
-     "id": "5rGwCMfIii695kouIA9xNu",
-     "url": "https://open.spotify.com/episode/5rGwCMfIii695kouIA9xNu",
-     "title": "（制作会議 #112）「スポンジ」フォローお願いします！　GOODLIFEフェア、親もや企画も",
-     "date": "2026-09-14",
-     "durationMs": 3301244
     }
    ]
   },
   "こどもそうだんしつ": {
    "showId": "1KExdSsjQnatS4TdseGoC0",
-   "count": 46,
+   "count": 48,
    "episodes": [
+    {
+     "id": "6vwfLCBVolJc5cIKqevv4c",
+     "url": "https://open.spotify.com/episode/6vwfLCBVolJc5cIKqevv4c",
+     "title": "地球 #23【こぼれ話】南極でマイナス60度を体験しました",
+     "date": "2026-12-01",
+     "durationMs": 607453
+    },
+    {
+     "id": "753EyosH6PFHNnnpfnrQFh",
+     "url": "https://open.spotify.com/episode/753EyosH6PFHNnnpfnrQFh",
+     "title": "地球 #23【本編】地上と海はどちらが広い？",
+     "date": "2026-12-01",
+     "durationMs": 441515
+    },
     {
      "id": "5SnibvhLplBaDEiZzkqFso",
      "url": "https://open.spotify.com/episode/5SnibvhLplBaDEiZzkqFso",
