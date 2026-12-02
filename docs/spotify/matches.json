@@ -1,63 +1,19 @@
 {
  "summary": {
-  "generatedAt": "2026-12-01T22:02:56.975Z",
-  "spotifyGeneratedAt": "2026-12-01T21:57:41.780Z",
+  "generatedAt": "2026-12-02T17:07:40.286Z",
+  "spotifyGeneratedAt": "2026-12-02T17:02:16.500Z",
   "ledgerRows": 6185,
-  "ledgerSpotifyEmpty": 17,
-  "verified": 6,
+  "ledgerSpotifyEmpty": 11,
+  "verified": 0,
   "counts": {
-   "VERIFIED": 6,
-   "VERIFIED_SAME": 271,
+   "VERIFIED_SAME": 277,
    "NO_ROW": 12,
    "CANDIDATE": 59,
    "HOLD": 1
   },
   "emptyNotInSpotifyList": 1
  },
- "verified": [
-  {
-   "ep": "EP-06805",
-   "url": "https://open.spotify.com/episode/4UNthp62NhN2jDanusg5ce",
-   "show": "ニュースの現場から",
-   "title": "（World Insight #9）中国にも「トー横」が？　社会の「切れ端」を自称する若者たち",
-   "spotifyDate": "2026-12-01"
-  },
-  {
-   "ep": "EP-06809",
-   "url": "https://open.spotify.com/episode/3lZkRvCP9hb142LCUBoNfd",
-   "show": "ニュースの学校",
-   "title": "アンソロピック",
-   "spotifyDate": "2026-12-01"
-  },
-  {
-   "ep": "EP-06808",
-   "url": "https://open.spotify.com/episode/52Ds4gXy3qsvgCyae8D4h3",
-   "show": "スポンジ",
-   "title": "（バスケ #56 ウインターカップ女子）選手層厚い京都精華、攻めるディフェンス大阪薫英　今年の展望は",
-   "spotifyDate": "2026-12-01"
-  },
-  {
-   "ep": "EP-06806",
-   "url": "https://open.spotify.com/episode/2FRncwHDs67Z98cJXZeG68",
-   "show": "MEDIA TALK",
-   "title": "（サステナ）COP31で感じた熱気　「環境を仕事に」支えるジュゴン愛",
-   "spotifyDate": "2026-12-01"
-  },
-  {
-   "ep": "EP-06810",
-   "url": "https://open.spotify.com/episode/6vwfLCBVolJc5cIKqevv4c",
-   "show": "こどもそうだんしつ",
-   "title": "地球 #23【こぼれ話】南極でマイナス60度を体験しました",
-   "spotifyDate": "2026-12-01"
-  },
-  {
-   "ep": "EP-06807",
-   "url": "https://open.spotify.com/episode/753EyosH6PFHNnnpfnrQFh",
-   "show": "こどもそうだんしつ",
-   "title": "地球 #23【本編】地上と海はどちらが広い？",
-   "spotifyDate": "2026-12-01"
-  }
- ],
+ "verified": [],
  "others": [
   {
    "show": "ニュースの現場から",
@@ -820,60 +776,6 @@
    "status": "CANDIDATE",
    "reason": "題名・日付は一致・長さが合わない",
    "spotifyUrl": "https://open.spotify.com/episode/2QmYn80GxvqdPM1MUVLAga"
-  },
-  {
-   "ep": "EP-06805",
-   "show": "ニュースの現場から",
-   "title": "（World Insight #9）中国にも「トー横」が？　社会の「切れ端」を自称する若者たち",
-   "published": "2026/12/02 04:00",
-   "status": "VERIFIED",
-   "reason": "番組ID・題名・日付・長さが一致",
-   "spotifyUrl": "https://open.spotify.com/episode/4UNthp62NhN2jDanusg5ce"
-  },
-  {
-   "ep": "EP-06806",
-   "show": "MEDIA TALK",
-   "title": "（サステナ）COP31で感じた熱気　「環境を仕事に」支えるジュゴン愛",
-   "published": "2026/12/02 04:00",
-   "status": "VERIFIED",
-   "reason": "番組ID・題名・日付・長さが一致",
-   "spotifyUrl": "https://open.spotify.com/episode/2FRncwHDs67Z98cJXZeG68"
-  },
-  {
-   "ep": "EP-06807",
-   "show": "こどもそうだんしつ",
-   "title": "地球 #23【本編】地上と海はどちらが広い？",
-   "published": "2026/12/02 04:00",
-   "status": "VERIFIED",
-   "reason": "番組ID・題名・日付・長さが一致",
-   "spotifyUrl": "https://open.spotify.com/episode/753EyosH6PFHNnnpfnrQFh"
-  },
-  {
-   "ep": "EP-06808",
-   "show": "スポンジ",
-   "title": "（バスケ #56 ウインターカップ女子）選手層厚い京都精華、攻めるディフェンス大阪薫英　今年の展望は",
-   "published": "2026/12/02 04:00",
-   "status": "VERIFIED",
-   "reason": "番組ID・題名・日付・長さが一致",
-   "spotifyUrl": "https://open.spotify.com/episode/52Ds4gXy3qsvgCyae8D4h3"
-  },
-  {
-   "ep": "EP-06809",
-   "show": "ニュースの学校",
-   "title": "アンソロピック",
-   "published": "2026/12/02 04:00",
-   "status": "VERIFIED",
-   "reason": "番組ID・題名・日付が一致・長さは番組ごとの一定差（Spotify版が約44秒短い）",
-   "spotifyUrl": "https://open.spotify.com/episode/3lZkRvCP9hb142LCUBoNfd"
-  },
-  {
-   "ep": "EP-06810",
-   "show": "こどもそうだんしつ",
-   "title": "地球 #23【こぼれ話】南極でマイナス60度を体験しました",
-   "published": "2026/12/02 04:05",
-   "status": "VERIFIED",
-   "reason": "番組ID・題名・日付・長さが一致",
-   "spotifyUrl": "https://open.spotify.com/episode/6vwfLCBVolJc5cIKqevv4c"
   }
  ]
 }
