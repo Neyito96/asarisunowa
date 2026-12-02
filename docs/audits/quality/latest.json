@@ -1,51 +1,51 @@
 {
  "v": 1,
- "auditedAt": "2026-12-01T11:57:50.948Z",
+ "auditedAt": "2026-12-02T18:19:16.973Z",
  "method": "scripts/audit/quality-audit.mjs（読み取り専用）",
  "summary": {
-  "publicEpisodes": 6139,
-  "snapshot": "2026-12-01",
-  "libraryVersion": "b6e6f5518ebdbfbb",
+  "publicEpisodes": 6145,
+  "snapshot": "2026-12-03",
+  "libraryVersion": "a60002015d2e1fa7",
   "urlRegistration": [
    {
     "service": "朝日新聞公式",
     "key": "asahi",
-    "registered": 6139,
+    "registered": 6145,
     "rate": 100,
     "badForm": 0
    },
    {
     "service": "Omny",
     "key": "omny",
-    "registered": 5829,
-    "rate": 95,
+    "registered": 5834,
+    "rate": 94.9,
     "badForm": 0
    },
    {
     "service": "Spotify",
     "key": "spotify",
-    "registered": 6128,
+    "registered": 6134,
     "rate": 99.8,
     "badForm": 0
    },
    {
     "service": "Apple Podcasts",
     "key": "apple",
-    "registered": 5486,
+    "registered": 5492,
     "rate": 89.4,
     "badForm": 1
    },
    {
     "service": "Amazon Music",
     "key": "amazon",
-    "registered": 1207,
-    "rate": 19.7,
+    "registered": 1217,
+    "rate": 19.8,
     "badForm": 0
    },
    {
     "service": "Pocket Casts",
     "key": "pocketcasts",
-    "registered": 6139,
+    "registered": 6145,
     "rate": 100,
     "badForm": 0
    },
@@ -59,14 +59,14 @@
    {
     "service": "LISTEN",
     "key": "listen",
-    "registered": 5043,
-    "rate": 82.1,
+    "registered": 5049,
+    "rate": 82.2,
     "badForm": 0
    },
    {
     "service": "Pody",
     "key": "pody",
-    "registered": 5235,
+    "registered": 5241,
     "rate": 85.3,
     "badForm": 0
    },
@@ -153,19 +153,19 @@
    {
     "check": "公開件数",
     "status": "PASS",
-    "evidence": "6139件で一致"
+    "evidence": "6145件で一致"
    },
    {
     "check": "宇宙と蔵の版",
     "status": "PASS",
-    "evidence": "どちらも b6e6f5518ebdbfbb"
+    "evidence": "どちらも a60002015d2e1fa7"
    }
   ],
   "change": {
    "brokenLinks": 0,
-   "descriptionIssues": 1,
+   "descriptionIssues": 0,
    "castReview": 0,
-   "publicEpisodes": 4
+   "publicEpisodes": 6
   }
  },
  "items": [
@@ -10132,674 +10132,674 @@
  ],
  "probes": [
   {
-   "ep": "EP-05932",
+   "ep": "EP-04381",
    "service": "spotify",
-   "url": "https://open.spotify.com/episode/5UUVefJ1NUmT063AA9q0Ap",
+   "url": "https://open.spotify.com/episode/5DXNJulChFe3Naj2hkKIZr",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-06485",
+   "ep": "EP-04846",
    "service": "spotify",
-   "url": "https://open.spotify.com/episode/28EoVjFs49BiY5vCDSu3qH",
+   "url": "https://open.spotify.com/episode/6zsvYQsIXCMhgqrZBhBuxS",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-00862",
+   "ep": "EP-05211",
    "service": "spotify",
-   "url": "https://open.spotify.com/episode/5rrdbmoV79CBI5gsTWOwhv",
+   "url": "https://open.spotify.com/episode/4bWRq4FFQt5BlzatKNPMzc",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-01466",
+   "ep": "EP-05710",
    "service": "spotify",
-   "url": "https://open.spotify.com/episode/6elMtaGQOUMzZ0QcUW7Xkp",
+   "url": "https://open.spotify.com/episode/5uMVaEDu7QAW7fqj2Ncg44",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-02007",
+   "ep": "EP-06261",
    "service": "spotify",
-   "url": "https://open.spotify.com/episode/2dPYRpscBAYJ1X60erka1H",
+   "url": "https://open.spotify.com/episode/4s8wcbFulZ9RXmRbmkLbbS",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-02510",
+   "ep": "EP-06764",
    "service": "spotify",
-   "url": "https://open.spotify.com/episode/6mB9AnCBrVVWC8GsEtYb7z",
+   "url": "https://open.spotify.com/episode/34AwJdaeW8lTMSBG5jD73J",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-03040",
+   "ep": "EP-01247",
    "service": "spotify",
-   "url": "https://open.spotify.com/episode/7DMhYIVADLETZAEgcRvV0N",
+   "url": "https://open.spotify.com/episode/33UqpfMzAMB3oRNv4wij7r",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-03569",
+   "ep": "EP-01798",
    "service": "spotify",
-   "url": "https://open.spotify.com/episode/0VZfh55Ei3nFtHlF5zHerZ",
+   "url": "https://open.spotify.com/episode/7e2ql1oj90zs2aZmRNZedW",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-04061",
+   "ep": "EP-02319",
    "service": "spotify",
-   "url": "https://open.spotify.com/episode/5O7pBp75r6a1QuUfRe0Rzr",
+   "url": "https://open.spotify.com/episode/5Q61ImYYDR21AYw8bAjYCA",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-04533",
+   "ep": "EP-02838",
    "service": "spotify",
-   "url": "https://open.spotify.com/episode/4lHIJgArQBbVB4NgExwIYf",
+   "url": "https://open.spotify.com/episode/5gdRU9dbhk2ZCEzg25C4h2",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-00044",
+   "ep": "EP-03383",
    "service": "spotify",
-   "url": "https://open.spotify.com/episode/0f10kLFdB2rYDglUMCYpsX",
+   "url": "https://open.spotify.com/episode/4ofBt6uH6kEp9Cdzlq8HGG",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-05407",
+   "ep": "EP-03907",
    "service": "spotify",
-   "url": "https://open.spotify.com/episode/0HqT2xiEJkNm0p6o25uWnB",
+   "url": "https://open.spotify.com/episode/2jJ5E4XWS4r0j61NM9pP7f",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-05860",
+   "ep": "EP-02132",
    "service": "pocketcasts",
-   "url": "https://pca.st/episode/f24b7379-d178-4d97-ae35-e71010d760ad",
+   "url": "https://pca.st/episode/584b3998-37a9-4fd8-95ee-ff7436b93aa6",
    "status": "BLOCKED",
    "note": "自動の巡回を断られた（HTTP 403）"
   },
   {
-   "ep": "EP-06415",
+   "ep": "EP-02643",
    "service": "pocketcasts",
-   "url": "https://pca.st/episode/6d5e1e82-2053-4117-858a-8bab00bd7b4f",
+   "url": "https://pca.st/episode/8bdc871c-bc23-4c3b-9e26-8ff619bf7b35",
    "status": "BLOCKED",
    "note": "自動の巡回を断られた（HTTP 403）"
   },
   {
-   "ep": "EP-00789",
+   "ep": "EP-03182",
    "service": "pocketcasts",
-   "url": "https://pca.st/episode/05651872-7158-4e20-8eaa-2929c934c90b",
+   "url": "https://pca.st/episode/a4414fb7-8ec4-46d7-9818-b6065dba6e38",
    "status": "BLOCKED",
    "note": "自動の巡回を断られた（HTTP 403）"
   },
   {
-   "ep": "EP-01385",
+   "ep": "EP-03716",
    "service": "pocketcasts",
-   "url": "https://pca.st/episode/427b1a07-475a-436c-a523-04a8b00566fb",
+   "url": "https://pca.st/episode/0a2d229b-ac1f-4577-ae85-7a7b48c85f2a",
    "status": "BLOCKED",
    "note": "自動の巡回を断られた（HTTP 403）"
   },
   {
-   "ep": "EP-01932",
+   "ep": "EP-04193",
    "service": "pocketcasts",
-   "url": "https://pca.st/episode/18c0cabe-dbb9-417e-82d8-d93a4b3ec149",
+   "url": "https://pca.st/episode/06fa8fb5-03ee-44ec-8198-f1494c6c9a0e",
    "status": "BLOCKED",
    "note": "自動の巡回を断られた（HTTP 403）"
   },
   {
-   "ep": "EP-02455",
+   "ep": "EP-04666",
    "service": "pocketcasts",
-   "url": "https://pca.st/episode/e3d1b82f-24e2-47f1-a4cf-5c52927c0915",
+   "url": "https://pca.st/episode/414e29a0-71e4-4355-8229-035db76880d5",
    "status": "BLOCKED",
    "note": "自動の巡回を断られた（HTTP 403）"
   },
   {
-   "ep": "EP-02985",
+   "ep": "EP-05030",
    "service": "pocketcasts",
-   "url": "https://pca.st/episode/d76db345-df8d-43eb-b6df-4e6f1cce61ef",
+   "url": "https://pca.st/episode/364e479e-341f-47ae-9040-79e96b3165cc",
    "status": "BLOCKED",
    "note": "自動の巡回を断られた（HTTP 403）"
   },
   {
-   "ep": "EP-00390",
+   "ep": "EP-00599",
    "service": "pocketcasts",
-   "url": "https://pca.st/episode/ed8e49e6-9723-41b0-b0cd-ca30e24a7645",
+   "url": "https://pca.st/episode/cf42da18-f420-43e0-b62c-ee070c076f7c",
    "status": "BLOCKED",
    "note": "自動の巡回を断られた（HTTP 403）"
   },
   {
-   "ep": "EP-00442",
+   "ep": "EP-06033",
    "service": "pocketcasts",
-   "url": "https://pca.st/episode/a9b415de-ef30-4996-bf1d-561a18783c24",
+   "url": "https://pca.st/episode/250f7b73-911b-4c8f-9a1b-4cf7f9c5e754",
    "status": "BLOCKED",
    "note": "自動の巡回を断られた（HTTP 403）"
   },
   {
-   "ep": "EP-00464",
+   "ep": "EP-06573",
    "service": "pocketcasts",
-   "url": "https://pca.st/episode/aac3cbc3-b9e4-4253-8543-c36727244ea7",
+   "url": "https://pca.st/episode/dbbb28c1-6fb1-40cf-8bd6-192311b352b4",
    "status": "BLOCKED",
    "note": "自動の巡回を断られた（HTTP 403）"
   },
   {
-   "ep": "EP-04976",
+   "ep": "EP-00138",
    "service": "pocketcasts",
-   "url": "https://pca.st/episode/3e1c1be1-17b4-4bec-8e52-097c0216d211",
+   "url": "https://pca.st/episode/62ef6189-3889-4d77-bda6-68526c635043",
    "status": "BLOCKED",
    "note": "自動の巡回を断られた（HTTP 403）"
   },
   {
-   "ep": "EP-05341",
+   "ep": "EP-01606",
    "service": "pocketcasts",
-   "url": "https://pca.st/episode/eb29b586-4764-4307-83fc-17a9250f21d9",
+   "url": "https://pca.st/episode/26eb9a8b-7131-4cb5-b3d0-49d3ff1a39a8",
    "status": "BLOCKED",
    "note": "自動の巡回を断られた（HTTP 403）"
   },
   {
-   "ep": "EP-02043",
+   "ep": "EP-06564",
    "service": "omny",
-   "url": "https://omny.fm/shows/asahi/734",
+   "url": "https://omny.fm/shows/arukiki-ajw/1077/embed",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-02523",
+   "ep": "EP-01212",
    "service": "omny",
-   "url": "https://omny.fm/shows/asahi/1161",
+   "url": "https://omny.fm/shows/asahi/445-3",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-03036",
+   "ep": "EP-01756",
    "service": "omny",
-   "url": "https://omny.fm/shows/asahi/1618",
+   "url": "https://omny.fm/shows/asahi/467",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-03559",
+   "ep": "EP-02251",
    "service": "omny",
-   "url": "https://omny.fm/shows/asahi/2113",
+   "url": "https://omny.fm/shows/asahi/928",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-04080",
+   "ep": "EP-02747",
    "service": "omny",
-   "url": "https://omny.fm/shows/asahi/42-2",
+   "url": "https://omny.fm/shows/asahi/1364",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-04529",
+   "ep": "EP-03267",
    "service": "omny",
-   "url": "https://omny.fm/shows/asahi/50-127",
+   "url": "https://omny.fm/shows/asahi/1822",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-00017",
+   "ep": "EP-03820",
    "service": "omny",
-   "url": "https://omny.fm/shows/asahi/yurutto20260925",
+   "url": "https://omny.fm/shows/asahi/2345",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-05376",
+   "ep": "EP-04294",
    "service": "omny",
-   "url": "https://omny.fm/shows/asahi/100-230",
+   "url": "https://omny.fm/shows/asahi/51-15",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-05862",
+   "ep": "EP-04738",
    "service": "omny",
-   "url": "https://omny.fm/shows/arukiki-ajw/375/embed",
+   "url": "https://omny.fm/shows/asahi/50-237",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-06391",
+   "ep": "EP-05097",
    "service": "omny",
-   "url": "https://omny.fm/shows/arukiki-ajw/pta-pta-904/embed",
+   "url": "https://omny.fm/shows/asahi/51-76",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-00906",
+   "ep": "EP-05545",
    "service": "omny",
-   "url": "https://omny.fm/shows/asahi/hd40",
+   "url": "https://omny.fm/shows/asahi/20260719",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-01527",
+   "ep": "EP-06055",
    "service": "omny",
-   "url": "https://omny.fm/shows/asahi/265",
+   "url": "https://omny.fm/shows/arukiki-ajw/ok-568/embed",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-06045",
+   "ep": "EP-04600",
    "service": "apple",
-   "url": "https://podcasts.apple.com/jp/podcast/%E6%A8%AA%E6%B5%9C%E3%81%AE%E9%8A%AD%E6%B9%AF-%E3%83%AB%E3%83%BC%E3%83%84%E3%81%AF%E8%83%BD%E7%99%BB%E5%8D%8A%E5%B3%B6%E3%81%AB%E3%81%82%E3%82%8A-%E7%8F%BE%E5%BD%B9%E3%83%90%E3%83%AA%E3%83%90%E3%83%AA%E3%81%AE90%E6%AD%B3%E3%81%AB%E3%82%82%E4%BC%9A%E3%81%84%E3%81%BE%E3%81%97%E3%81%9F-558/id6802972000?i=1000785151245",
+   "url": "https://podcasts.apple.com/jp/podcast/%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%97%E3%82%82%E6%98%8E%E6%B2%BB%E3%81%AE%E8%B2%B4%E9%87%8D%E6%9B%B8%E3%82%82-%E4%BA%AC%E9%83%BD%E5%9B%BD%E9%9A%9B%E3%83%9E%E3%83%B3%E3%82%AC%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0%E5%B7%A8%E5%A4%A7%E5%8F%8E%E8%94%B5%E5%BA%AB%E3%81%AB%E5%85%A5%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%9F-50-164/id1527037575?i=1000598931123&uo=4",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-06525",
+   "ep": "EP-00059",
    "service": "apple",
-   "url": "https://podcasts.apple.com/jp/podcast/%E9%9F%B3%E5%A3%B0%E8%AA%AD%E3%81%BF%E4%B8%8A%E3%81%92%E5%AF%BE%E5%BF%9C%E3%81%AA%E3%81%AE%E3%81%AB%E3%83%A8%E3%82%B3%E6%9B%B8%E3%81%8D%E3%82%92%E3%82%BF%E3%83%86%E8%AA%AD%E3%81%BF-%E3%81%9D%E3%81%93%E3%81%AB%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B7%E3%83%93%E3%83%AA%E3%83%86%E3%82%A3%E3%81%AF%E3%81%82%E3%82%8B%E3%81%AE%E3%81%8B%E3%81%84-1038/id6802972000?i=1000784251945",
+   "url": "https://podcasts.apple.com/jp/podcast/%E3%82%82%E3%81%A3%E3%81%A8%E8%A9%B1%E3%81%9D%E3%81%86-%E3%81%A9%E3%81%86%E3%82%84%E3%81%A3%E3%81%9F%E3%82%89%E7%9C%A0%E3%82%8C%E3%82%8B%E3%81%8B%E3%81%AA-%E3%82%8F%E3%81%9F%E3%81%97%E3%82%82%E6%89%8B%E6%8E%A2%E3%82%8A/id1592938106?i=1000780301470&uo=4",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-00887",
+   "ep": "EP-05370",
    "service": "apple",
-   "url": "https://podcasts.apple.com/jp/podcast/%E7%B5%90%E8%AB%96%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AF-%E6%97%A5%E6%9C%AC%E3%83%A4%E3%83%90%E3%81%8F%E3%81%AA%E3%81%84-%E7%B1%B3%E4%B8%AD%E9%A6%96%E8%84%B3%E4%BC%9A%E8%AB%87%E3%82%92%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8B-171/id1822960480?i=1000768791971&uo=4",
+   "url": "https://podcasts.apple.com/jp/podcast/%E4%B8%96%E7%95%8C%E3%81%A7%E8%B5%B7%E3%81%8D%E3%81%A6%E3%81%84%E3%82%8B%E3%81%93%E3%81%A8%E3%82%92%E6%9B%B8%E3%81%8D%E5%8F%96%E3%82%8B%E8%A9%A9-%E3%81%9D%E3%82%8C%E3%81%AF%E8%A8%98%E4%BA%8B%E3%81%AB%E4%BC%BC%E3%81%A6-%E8%A9%A9%E4%BA%BA-%E5%90%91%E5%9D%82%E3%81%8F%E3%81%98%E3%82%89%E3%81%95%E3%82%93-%E5%BE%8C%E7%B7%A8-50-541/id1527037575?i=1000735438997&uo=4",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-02106",
+   "ep": "EP-05829",
    "service": "apple",
-   "url": "https://podcasts.apple.com/jp/podcast/%E5%B9%B3%E5%92%8C%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92%E3%81%AB%E8%BF%91%E3%81%A5%E3%81%91%E3%81%AA%E3%81%84%E8%A2%AB%E7%88%86%E8%80%85%E3%82%82-%E3%81%93%E3%81%AE%E8%A1%97%E3%81%A7%E5%87%BA%E4%BC%9A%E3%81%A3%E3%81%A6-%E8%80%B3%E3%81%A7%E8%81%9E%E3%81%8F%E5%BA%83%E5%B3%B6-795/id1526773927?i=1000575564028&uo=4",
+   "url": "https://podcasts.apple.com/jp/podcast/%E5%AF%92%E3%81%84%E6%95%99%E5%AE%A4%E3%82%92%E3%81%AA%E3%82%93%E3%81%A8%E3%81%8B%E3%81%97%E3%81%9F%E3%81%84-%E9%AB%98%E6%A0%A1%E7%94%9F%E3%81%AF%E5%8B%95%E3%81%84%E3%81%9F-%E6%88%91%E6%85%A2%E3%81%97%E3%81%AA%E3%81%84%E7%9C%81%E3%82%A8%E3%83%8D-342/id6802972000?i=1000785563210",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-02556",
+   "ep": "EP-06321",
    "service": "apple",
-   "url": "https://podcasts.apple.com/jp/podcast/%E3%83%9E%E3%82%A4%E3%83%8A%E3%83%B3%E3%83%90%E3%83%BC%E5%95%8F%E9%A1%8C%E3%81%AE%E6%B7%B1%E5%B1%A4-%E5%89%8D%E7%B7%A8-%E9%AB%98%E6%9C%A8%E6%B5%A9%E5%85%89%E6%B0%8F-a%E3%82%B3%E3%83%BC%E3%82%B9%E3%81%A8b%E3%82%B3%E3%83%BC%E3%82%B9%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99-1190/id1526773927?i=1000621555161&uo=4",
+   "url": "https://podcasts.apple.com/jp/podcast/%E3%83%86%E3%83%AC%E3%83%93%E3%81%8C%E3%82%82%E3%81%97%E3%82%AA%E3%83%AF%E3%82%B3%E3%83%B3%E3%81%A7%E3%82%82-%E5%B8%8C%E6%9C%9B%E3%81%AF%E6%8D%A8%E3%81%A6%E3%81%AA%E3%81%84-%E8%AA%B0%E3%81%B2%E3%81%A8%E3%82%8A%E5%8F%96%E3%82%8A%E6%AE%8B%E3%81%95%E3%81%AA%E3%81%84%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2-%E5%BE%8C%E7%B7%A8-834/id6802972000?i=1000784596437",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-03036",
+   "ep": "EP-06756",
    "service": "apple",
-   "url": "https://podcasts.apple.com/jp/podcast/%E5%90%8D%E4%BD%9C%E3%82%82%E3%81%98%E3%81%A3%E3%81%A6-%E7%AB%8B%E3%81%9F%E3%81%B8%E3%82%93%E3%81%AE%E3%81%8B%E3%81%84-%E3%81%B2%E3%81%AD%E3%81%A3%E3%81%A6%E7%94%9F%E3%81%BF%E5%87%BA%E3%81%99-%E9%9F%BF%E3%81%8F%E8%A6%8B%E5%87%BA%E3%81%97-1618/id1526773927?i=1000666940230&uo=4",
+   "url": "https://podcasts.apple.com/jp/podcast/think-gender-%E5%B0%8F%E4%BE%BF%E5%99%A8%E3%81%AE%E3%83%A2%E3%83%A4%E3%83%A2%E3%83%A4-%E7%94%B7%E6%80%A7%E3%83%88%E3%82%A4%E3%83%AC%E3%81%AE%E3%83%97%E3%83%A9%E3%82%A4%E3%83%90%E3%82%B7%E3%83%BC%E3%82%82%E5%AE%88%E3%82%8A%E3%81%9F%E3%81%84/id1526773927?i=1000802985491&uo=4",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-03506",
+   "ep": "EP-01184",
    "service": "apple",
-   "url": "https://podcasts.apple.com/jp/podcast/%E6%85%B0%E9%9C%8A%E3%81%AE%E5%A0%B4%E3%81%AB%E9%9F%BF%E3%81%8F-%E6%8B%A1%E5%A3%B0%E6%A9%9F%E3%81%8B%E3%82%89%E3%81%AE%E5%A3%B0-%E3%81%9D%E3%82%8C%E3%82%82%E3%81%BE%E3%81%9F%E8%A1%A8%E7%8F%BE%E3%81%AE%E8%87%AA%E7%94%B1%E3%81%A7%E3%81%97%E3%82%87%E3%81%86%E3%81%8B-2060/id1526773927?i=1000736478083&uo=4",
+   "url": "https://podcasts.apple.com/jp/podcast/%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2-%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B3%E5%88%B0%E6%9D%A5-%E9%96%A2%E6%9D%B1%E5%8D%8D%E3%83%9C%E3%83%BC%E3%82%A4%E3%82%BA-3%E4%BA%BA%E3%81%AE%E6%B4%BB%E8%BA%8D%E3%81%AF-%E5%A5%B3%E5%AD%90%E3%81%AE%E6%96%B0%E6%98%9F%E3%81%8C%E8%AA%95%E7%94%9F-1328/id6803013072?i=1000784335983&uo=4",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-00408",
+   "ep": "EP-02328",
    "service": "apple",
-   "url": "https://podcasts.apple.com/jp/podcast/%E3%82%A2%E3%82%A4%E3%82%B9%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%96%E5%AE%9F%E9%A8%93/id1551595534?i=1000795999606",
+   "url": "https://podcasts.apple.com/jp/podcast/%E8%B6%85%E5%AE%97%E6%B4%BE%E3%81%A7%E5%96%B6%E3%82%80%E8%87%AA%E6%AD%BB%E8%80%85%E3%81%AE%E8%BF%BD%E6%82%BC%E6%B3%95%E8%A6%81-%E5%BA%83%E3%81%8C%E3%82%8B%E7%A4%BE%E4%BC%9A%E3%81%AE%E8%AA%8D%E7%9F%A5-%E5%A4%89%E3%82%8F%E3%82%89%E3%81%AC%E6%82%B2%E3%81%97%E3%81%BF-992/id1526773927?i=1000597059540&uo=4",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-04427",
+   "ep": "EP-02792",
    "service": "apple",
-   "url": "https://podcasts.apple.com/jp/podcast/%E6%99%AE%E9%80%9A-%E3%81%8C%E7%95%B0%E5%BD%A9%E3%82%92%E6%94%BE%E3%81%A4%E3%81%9F%E3%82%81-%E5%83%95%E3%82%89%E3%81%AB%E5%87%BA%E6%9D%A5%E3%82%8B%E3%81%93%E3%81%A8%E3%81%A3%E3%81%A6-%E4%B8%8A%E5%87%BA%E9%81%BC%E5%B9%B3%E3%81%95%E3%82%93-97-41/id1527037575?i=1000575800019&uo=4",
+   "url": "https://podcasts.apple.com/jp/podcast/%E7%AC%91%E3%81%84%E9%A3%AF%E5%93%B2%E5%A4%AB%E3%81%AE%E3%81%97%E3%82%93%E3%81%B6%E3%82%93%E6%95%99%E5%AE%A466-%E7%94%9F%E6%85%8B%E7%B3%BB-%E5%85%A8%E5%9B%BD%E8%AA%BF%E6%9F%BB%E3%82%92/id1526773927?i=1000643487864&uo=4",
+   "status": "PASS",
+   "note": "題名一致"
+  },
+  {
+   "ep": "EP-03275",
+   "service": "apple",
+   "url": "https://podcasts.apple.com/jp/podcast/%E3%81%84%E3%81%A1%E3%81%8B%E3%82%89%E3%82%8F%E3%81%8B%E3%82%8B%E3%82%A4%E3%83%A9%E3%83%B3%E6%A0%B8%E5%95%8F%E9%A1%8C-%E8%AA%B0%E3%82%82%E9%A0%BC%E3%82%8C%E3%81%AA%E3%81%84%E5%9B%BD%E3%81%AE%E7%94%9F%E5%AD%98%E6%88%A6%E7%95%A5-1829/id1526773927?i=1000701142055",
+   "status": "PASS",
+   "note": "題名一致"
+  },
+  {
+   "ep": "EP-03760",
+   "service": "apple",
+   "url": "https://podcasts.apple.com/jp/podcast/%E7%A4%BE%E9%95%B7%E3%81%AE%E5%8F%B3%E8%85%95-%E3%81%AB%E5%BF%9C%E5%8B%9F130%E4%BA%BA-%E5%A4%A7%E5%AD%A6%E3%81%8C%E5%9C%B0%E5%9F%9F%E3%81%AE%E7%B5%90%E7%AF%80%E7%82%B9%E3%81%AB-8%E3%81%8C%E3%81%91%E7%A4%BE%E4%BC%9A-%E3%82%92%E8%AA%9E%E3%82%8D%E3%81%86-2299/id1526773927?i=1000776162403&uo=4",
+   "status": "PASS",
+   "note": "題名一致"
+  },
+  {
+   "ep": "EP-04174",
+   "service": "apple",
+   "url": "https://podcasts.apple.com/jp/podcast/100-27-%E5%9B%BD%E5%AE%B6%E3%82%88%E3%82%8A%E3%82%82%E5%83%95%E3%82%89%E3%82%92%E7%9F%A5%E3%82%8B%E3%83%97%E3%83%A9%E3%83%83%E3%83%88%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%BC%E3%81%A8-%E3%81%A9%E3%81%86%E5%90%91%E3%81%8D%E5%90%88%E3%81%86-%E3%83%A1%E3%82%BF-%E3%81%8B%E3%82%89%E8%80%83%E3%81%88%E3%82%8B/id1527037575?i=1000544016732&uo=4",
+   "status": "PASS",
+   "note": "題名一致"
+  },
+  {
+   "ep": "EP-01398",
+   "service": "listen",
+   "url": "https://listen.style/p/tvzppbdm/sxs6jrp1",
+   "status": "PASS",
+   "note": "題名一致"
+  },
+  {
+   "ep": "EP-01850",
+   "service": "listen",
+   "url": "https://listen.style/p/tvzppbdm/kgbhkgrh",
+   "status": "PASS",
+   "note": "題名一致"
+  },
+  {
+   "ep": "EP-02280",
+   "service": "listen",
+   "url": "https://listen.style/p/tvzppbdm/qhsdblck",
+   "status": "PASS",
+   "note": "題名一致"
+  },
+  {
+   "ep": "EP-02700",
+   "service": "listen",
+   "url": "https://listen.style/p/tvzppbdm/btvt7vav",
+   "status": "PASS",
+   "note": "題名一致"
+  },
+  {
+   "ep": "EP-03162",
+   "service": "listen",
+   "url": "https://listen.style/p/tvzppbdm/cxdisnep",
+   "status": "PASS",
+   "note": "題名一致"
+  },
+  {
+   "ep": "EP-03626",
+   "service": "listen",
+   "url": "https://listen.style/p/tvzppbdm/y63lvhfz",
+   "status": "PASS",
+   "note": "題名一致"
+  },
+  {
+   "ep": "EP-04032",
+   "service": "listen",
+   "url": "https://listen.style/p/vbc86ror/n8dfzzsk",
+   "status": "PASS",
+   "note": "題名一致"
+  },
+  {
+   "ep": "EP-04463",
+   "service": "listen",
+   "url": "https://listen.style/p/vbc86ror/43qv3ehg",
    "status": "PASS",
    "note": "題名一致"
   },
   {
    "ep": "EP-04834",
-   "service": "apple",
-   "url": "https://podcasts.apple.com/jp/podcast/x68000-%E5%BE%A9%E5%88%BB-%E4%BC%9D%E8%AA%AC%E3%81%AE%E3%83%91%E3%82%BD%E3%82%B3%E3%83%B3%E3%81%8C%E4%BB%A4%E5%92%8C%E3%81%AB%E5%86%8D%E3%81%B3%E8%BC%9D%E3%81%84%E3%81%9F-50-279/id1527037575?i=1000639249945&uo=4",
-   "status": "PASS",
-   "note": "題名一致"
-  },
-  {
-   "ep": "EP-05146",
-   "service": "apple",
-   "url": "https://podcasts.apple.com/jp/podcast/%E9%A3%9F%E4%BA%8B%E4%BC%9A-%E3%81%84%E3%81%A4%E3%82%82%E7%A7%81%E3%81%8C%E8%A8%80%E3%81%84%E5%87%BA%E3%81%97%E3%81%A3%E3%81%BA-%E3%81%9F%E3%81%BE%E3%81%AB%E3%81%AF%E7%A7%81%E3%82%92%E8%AA%98%E3%81%A3%E3%81%A6%E3%82%88-100-188/id1527037575?i=1000685529450&uo=4",
-   "status": "PASS",
-   "note": "題名一致"
-  },
-  {
-   "ep": "EP-05563",
-   "service": "apple",
-   "url": "https://podcasts.apple.com/jp/podcast/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%81%8C%E3%81%AA%E3%81%8F%E3%81%A6%E3%82%82%E7%94%9F%E3%81%8D%E3%81%A6%E3%81%84%E3%81%91%E3%82%8B-%E5%90%8C%E7%B4%9A%E7%94%9F%E3%81%AB%E8%A8%80%E3%82%8F%E3%82%8C%E3%81%A6-%E8%A8%98%E8%80%85%E3%81%9F%E3%81%A1%E3%81%AF%E8%80%83%E3%81%88%E3%81%9F-z%E4%B8%96%E4%BB%A3%E3%81%AE%E3%83%AA%E3%82%A2%E3%83%AB-%E5%89%8D%E7%B7%A8/id1527037575?i=1000780300971&uo=4",
-   "status": "PASS",
-   "note": "題名一致"
-  },
-  {
-   "ep": "EP-04622",
    "service": "listen",
-   "url": "https://listen.style/p/vbc86ror/lsd5lg3d",
+   "url": "https://listen.style/p/vbc86ror/zdhhetfi",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-00047",
+   "ep": "EP-05118",
    "service": "listen",
-   "url": "https://listen.style/p/yhap2rfc/y3453wgx",
+   "url": "https://listen.style/p/vbc86ror/dry20svb",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-05328",
+   "ep": "EP-00593",
    "service": "listen",
-   "url": "https://listen.style/p/vbc86ror/xmfwmq0l",
+   "url": "https://listen.style/p/pkvcigu2/vetw4irw",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-06613",
+   "ep": "EP-00721",
    "service": "listen",
-   "url": "https://listen.style/p/vbc86ror/aoqlq66r",
+   "url": "https://listen.style/p/pkvcigu2/z9pnoiwa",
    "status": "PASS",
    "note": "題名一致"
   },
   {
-   "ep": "EP-00938",
-   "service": "listen",
-   "url": "https://listen.style/p/ywaodpkl/fa3y2oss",
-   "status": "PASS",
-   "note": "題名一致"
-  },
-  {
-   "ep": "EP-01629",
-   "service": "listen",
-   "url": "https://listen.style/p/tvzppbdm/pqp6sqhs",
-   "status": "PASS",
-   "note": "題名一致"
-  },
-  {
-   "ep": "EP-02060",
-   "service": "listen",
-   "url": "https://listen.style/p/tvzppbdm/6nin0fxt",
-   "status": "PASS",
-   "note": "題名一致"
-  },
-  {
-   "ep": "EP-02491",
-   "service": "listen",
-   "url": "https://listen.style/p/tvzppbdm/memxk76o",
-   "status": "PASS",
-   "note": "題名一致"
-  },
-  {
-   "ep": "EP-02925",
-   "service": "listen",
-   "url": "https://listen.style/p/tvzppbdm/hvds46o4",
-   "status": "PASS",
-   "note": "題名一致"
-  },
-  {
-   "ep": "EP-03392",
-   "service": "listen",
-   "url": "https://listen.style/p/tvzppbdm/l81t9fsy",
-   "status": "PASS",
-   "note": "題名一致"
-  },
-  {
-   "ep": "EP-03860",
-   "service": "listen",
-   "url": "https://listen.style/p/vbc86ror/nawgtli7",
-   "status": "PASS",
-   "note": "題名一致"
-  },
-  {
-   "ep": "EP-04240",
-   "service": "listen",
-   "url": "https://listen.style/p/vbc86ror/44vxrmzz",
-   "status": "PASS",
-   "note": "題名一致"
-  },
-  {
-   "ep": "EP-06769",
+   "ep": "EP-06385",
    "service": "amazon",
-   "url": "https://music.amazon.co.jp/podcasts/55b49660-b1f3-482d-9b1e-791337153bc2/episodes/9a40d46b-d9ae-4d66-93ec-2486c618218a",
+   "url": "https://music.amazon.co.jp/podcasts/16cb0d1f-42eb-433b-8696-b435641c4723/episodes/063dfc70-1827-464b-8fed-56223b55b1dd",
    "status": "BLOCKED",
    "note": "ブラウザでの描画が必要"
   },
   {
-   "ep": "EP-00356",
+   "ep": "EP-06493",
    "service": "amazon",
-   "url": "https://music.amazon.co.jp/podcasts/16cb0d1f-42eb-433b-8696-b435641c4723/episodes/c1df11da-9ab8-4a17-825b-a32c656ae512",
+   "url": "https://music.amazon.co.jp/podcasts/16cb0d1f-42eb-433b-8696-b435641c4723/episodes/1c36b7d8-a27c-4ab5-b3e0-0ab37cdd2aed",
    "status": "BLOCKED",
    "note": "ブラウザでの描画が必要"
   },
   {
-   "ep": "EP-00094",
+   "ep": "EP-06612",
    "service": "amazon",
-   "url": "https://music.amazon.co.jp/podcasts/c0bbd7fe-8cfb-4e94-9ec3-7c825aa70217/episodes/78c9b5b7-2658-428c-be23-accc79178358",
+   "url": "https://music.amazon.co.jp/podcasts/0af07b90-b96f-4f5a-a4c7-8da6fddc5685/episodes/80afa264-b87a-4ca9-8d5c-5f7e358b0fbc",
    "status": "BLOCKED",
    "note": "ブラウザでの描画が必要"
   },
   {
-   "ep": "EP-05713",
+   "ep": "EP-06732",
    "service": "amazon",
-   "url": "https://music.amazon.co.jp/podcasts/16cb0d1f-42eb-433b-8696-b435641c4723/episodes/442689df-acf6-4ce4-b301-18779d902e4c",
+   "url": "https://music.amazon.co.jp/podcasts/c0bbd7fe-8cfb-4e94-9ec3-7c825aa70217/episodes/227cdba1-3c0d-4ef1-9c7d-9d821f35f757",
    "status": "BLOCKED",
    "note": "ブラウザでの描画が必要"
   },
   {
-   "ep": "EP-05826",
+   "ep": "EP-00124",
    "service": "amazon",
-   "url": "https://music.amazon.co.jp/podcasts/16cb0d1f-42eb-433b-8696-b435641c4723/episodes/de45753c-a734-407e-851a-2dc59661fd87",
+   "url": "https://music.amazon.co.jp/podcasts/297be73b-0c9b-4629-85a9-f51e179a1292/episodes/421d8459-0162-4677-b029-771481ce207a",
    "status": "BLOCKED",
    "note": "ブラウザでの描画が必要"
   },
   {
-   "ep": "EP-05932",
+   "ep": "EP-00045",
    "service": "amazon",
-   "url": "https://music.amazon.co.jp/podcasts/16cb0d1f-42eb-433b-8696-b435641c4723/episodes/c359223a-27c5-4acc-b352-378d552ad2af",
+   "url": "https://music.amazon.co.jp/podcasts/0af07b90-b96f-4f5a-a4c7-8da6fddc5685/episodes/7a9fc9de-ab10-4f31-b2be-c97cfcf6068c",
    "status": "BLOCKED",
    "note": "ブラウザでの描画が必要"
   },
   {
-   "ep": "EP-06058",
+   "ep": "EP-05652",
    "service": "amazon",
-   "url": "https://music.amazon.co.jp/podcasts/16cb0d1f-42eb-433b-8696-b435641c4723/episodes/ffc09e4d-43d2-46a6-8582-ce019fa95f70",
+   "url": "https://music.amazon.co.jp/podcasts/16cb0d1f-42eb-433b-8696-b435641c4723/episodes/f704ad0e-8aee-4d1d-83cf-4b6b562dfcae",
    "status": "BLOCKED",
    "note": "ブラウザでの描画が必要"
   },
   {
-   "ep": "EP-06186",
+   "ep": "EP-05779",
    "service": "amazon",
-   "url": "https://music.amazon.co.jp/podcasts/16cb0d1f-42eb-433b-8696-b435641c4723/episodes/4cf72533-36eb-4050-a20c-e1e5f2a75747",
+   "url": "https://music.amazon.co.jp/podcasts/16cb0d1f-42eb-433b-8696-b435641c4723/episodes/2a0eb5d7-a2af-4e8c-8dc4-88d0ca4f72d1",
    "status": "BLOCKED",
    "note": "ブラウザでの描画が必要"
   },
   {
-   "ep": "EP-06309",
+   "ep": "EP-05885",
    "service": "amazon",
-   "url": "https://music.amazon.co.jp/podcasts/16cb0d1f-42eb-433b-8696-b435641c4723/episodes/797762d2-42f3-4d03-9e57-ff263af3a81b",
+   "url": "https://music.amazon.co.jp/podcasts/16cb0d1f-42eb-433b-8696-b435641c4723/episodes/78cf1077-aaa1-49d1-beb1-b9f1d6655774",
    "status": "BLOCKED",
    "note": "ブラウザでの描画が必要"
   },
   {
-   "ep": "EP-06420",
+   "ep": "EP-06008",
    "service": "amazon",
-   "url": "https://music.amazon.co.jp/podcasts/16cb0d1f-42eb-433b-8696-b435641c4723/episodes/7e282629-a6d9-4e0f-8d91-1fd2542fd134",
+   "url": "https://music.amazon.co.jp/podcasts/16cb0d1f-42eb-433b-8696-b435641c4723/episodes/26effc20-a5f9-4e06-be70-5032d9d9a088",
    "status": "BLOCKED",
    "note": "ブラウザでの描画が必要"
   },
   {
-   "ep": "EP-06529",
+   "ep": "EP-06137",
    "service": "amazon",
-   "url": "https://music.amazon.co.jp/podcasts/16cb0d1f-42eb-433b-8696-b435641c4723/episodes/616b6314-3098-4f6a-b4bc-f7d841901f75",
+   "url": "https://music.amazon.co.jp/podcasts/16cb0d1f-42eb-433b-8696-b435641c4723/episodes/c7f0d0d0-2cc8-4ede-9088-cea43daeb994",
    "status": "BLOCKED",
    "note": "ブラウザでの描画が必要"
   },
   {
-   "ep": "EP-06651",
+   "ep": "EP-06264",
    "service": "amazon",
-   "url": "https://music.amazon.co.jp/podcasts/edb44df6-5b86-4b52-88cf-cb270180b9f4/episodes/9328f0f6-5512-46be-aebc-551a11572436",
+   "url": "https://music.amazon.co.jp/podcasts/16cb0d1f-42eb-433b-8696-b435641c4723/episodes/40d60e55-f307-429c-8e31-eb3246d73923",
    "status": "BLOCKED",
    "note": "ブラウザでの描画が必要"
   },
   {
-   "ep": "EP-05860",
+   "ep": "EP-02132",
    "service": "asahi",
-   "url": "https://www.asahi.com/special/podcasts/item/?itemid=03109959-3dc2-461e-bcc0-b4aa00e43fbd",
+   "url": "https://www.asahi.com/special/podcasts/item/?itemid=a3d5f689-fbd0-44e0-a512-aefc0062fd48",
    "status": "BLOCKED",
    "note": "朝日新聞の公式ページは描画が必要（題名をHTMLから取れない）"
   },
   {
-   "ep": "EP-06415",
+   "ep": "EP-02643",
    "service": "asahi",
-   "url": "https://www.asahi.com/special/podcasts/item/?itemid=66aa8afa-c079-41df-90fa-b4aa00a55c3b",
+   "url": "https://www.asahi.com/special/podcasts/item/?itemid=0448996e-bb80-4a3e-98b1-b08400e9cfe7",
    "status": "BLOCKED",
    "note": "朝日新聞の公式ページは描画が必要（題名をHTMLから取れない）"
   },
   {
-   "ep": "EP-00789",
+   "ep": "EP-03182",
    "service": "asahi",
-   "url": "https://www.asahi.com/special/podcasts/item/?itemid=fec28aa1-8d04-49d5-a389-b27200771d2f",
+   "url": "https://www.asahi.com/special/podcasts/item/?itemid=3dcaab0d-6191-47c0-8d97-b25600988dad",
    "status": "BLOCKED",
    "note": "朝日新聞の公式ページは描画が必要（題名をHTMLから取れない）"
   },
   {
-   "ep": "EP-01385",
+   "ep": "EP-03716",
    "service": "asahi",
-   "url": "https://www.asahi.com/special/podcasts/item/?itemid=b464100b-953d-4e0b-bab3-ac7801880b13",
+   "url": "https://www.asahi.com/special/podcasts/item/?itemid=347bb1a4-0773-44b8-8c7d-b44000908a9b",
    "status": "BLOCKED",
    "note": "朝日新聞の公式ページは描画が必要（題名をHTMLから取れない）"
   },
   {
-   "ep": "EP-01932",
+   "ep": "EP-04193",
    "service": "asahi",
-   "url": "https://www.asahi.com/special/podcasts/item/?itemid=4e49f726-a4bc-4b74-b81e-ae6600804aa3",
+   "url": "https://www.asahi.com/special/podcasts/item/?itemid=f697260f-b210-442d-b6fb-ae0500b1906f",
    "status": "BLOCKED",
    "note": "朝日新聞の公式ページは描画が必要（題名をHTMLから取れない）"
   },
   {
-   "ep": "EP-02455",
+   "ep": "EP-04666",
    "service": "asahi",
-   "url": "https://www.asahi.com/special/podcasts/item/?itemid=3cccc07c-cb66-4f22-9b56-aff600e193ff",
+   "url": "https://www.asahi.com/special/podcasts/item/?itemid=2a9dd5c0-4840-4ea5-80bd-aff100625dab",
    "status": "BLOCKED",
    "note": "朝日新聞の公式ページは描画が必要（題名をHTMLから取れない）"
   },
   {
-   "ep": "EP-02985",
+   "ep": "EP-05030",
    "service": "asahi",
-   "url": "https://www.asahi.com/special/podcasts/item/?itemid=54a46578-818f-4678-a5cb-b1a800f1cdbb",
+   "url": "https://www.asahi.com/special/podcasts/item/?itemid=02d2c95b-e773-496b-a825-b1d700b22e40",
    "status": "BLOCKED",
    "note": "朝日新聞の公式ページは描画が必要（題名をHTMLから取れない）"
   },
   {
-   "ep": "EP-00390",
+   "ep": "EP-00599",
    "service": "asahi",
-   "url": "https://www.asahi.com/special/podcasts/item/?itemid=21e8369f-aaa1-4f3d-8450-b4aa01010448",
+   "url": "https://www.asahi.com/special/podcasts/item/?itemid=8a357aac-81ce-40d7-9f75-b37c007a1dcc",
    "status": "BLOCKED",
    "note": "朝日新聞の公式ページは描画が必要（題名をHTMLから取れない）"
   },
   {
-   "ep": "EP-00442",
+   "ep": "EP-06033",
    "service": "asahi",
-   "url": "https://www.asahi.com/special/podcasts/item/?itemid=5ea86e52-6e36-475e-96d6-b4860041cd2b",
+   "url": "https://www.asahi.com/special/podcasts/item/?itemid=58383262-e02a-40fa-a022-b4aa00d4065a",
    "status": "BLOCKED",
    "note": "朝日新聞の公式ページは描画が必要（題名をHTMLから取れない）"
   },
   {
-   "ep": "EP-00464",
+   "ep": "EP-06573",
    "service": "asahi",
-   "url": "https://www.asahi.com/special/podcasts/item/?itemid=a03a36ed-7395-4dcd-bdaf-b46a0071a437",
+   "url": "https://www.asahi.com/special/podcasts/item/?itemid=52c46541-9d40-49f5-8b6e-b4aa0092741e",
    "status": "BLOCKED",
    "note": "朝日新聞の公式ページは描画が必要（題名をHTMLから取れない）"
   },
   {
-   "ep": "EP-04976",
+   "ep": "EP-00138",
    "service": "asahi",
-   "url": "https://www.asahi.com/special/podcasts/item/?itemid=fc5f0206-f11a-430f-857f-b18f00a11079",
+   "url": "https://www.asahi.com/special/podcasts/item/?itemid=e63e3ad8-b3a6-4dba-a9d2-b488006b9a62",
    "status": "BLOCKED",
    "note": "朝日新聞の公式ページは描画が必要（題名をHTMLから取れない）"
   },
   {
-   "ep": "EP-05341",
+   "ep": "EP-01606",
    "service": "asahi",
-   "url": "https://www.asahi.com/special/podcasts/item/?itemid=aa10d4d6-22b2-4ec8-bd15-b35a018b0ad2",
+   "url": "https://www.asahi.com/special/podcasts/item/?itemid=7a05d94b-b94d-4da2-82af-ad6d000d3f98",
    "status": "BLOCKED",
    "note": "朝日新聞の公式ページは描画が必要（題名をHTMLから取れない）"
   },
   {
-   "ep": "EP-03720",
+   "ep": "EP-04903",
    "service": "pody",
-   "url": "https://pody.jp/player/4UD5sHilP15gqAc0clXN/XeTkHVOM9zW8JYbuJSfQ",
+   "url": "https://pody.jp/player/woMdDOpTDIxhqS4HtAsS/VHlncu0h19BnDfpEfp5L",
    "status": "BLOCKED",
    "note": "未対応"
   },
   {
-   "ep": "EP-04128",
+   "ep": "EP-05194",
    "service": "pody",
-   "url": "https://pody.jp/player/woMdDOpTDIxhqS4HtAsS/tQvrHnUOpk1pA8J7NRO2",
+   "url": "https://pody.jp/player/woMdDOpTDIxhqS4HtAsS/4rOEAehRe3sDysiCGDKz",
    "status": "BLOCKED",
    "note": "未対応"
   },
   {
-   "ep": "EP-04526",
+   "ep": "EP-00604",
    "service": "pody",
-   "url": "https://pody.jp/player/woMdDOpTDIxhqS4HtAsS/xQe5XJzUbDNQVXE8tdhb",
+   "url": "https://pody.jp/player/9AQzhKhH9FOoGcb5V7OL/kEdIIaypTvOGWEfo7V1D",
    "status": "BLOCKED",
    "note": "未対応"
   },
   {
-   "ep": "EP-04962",
+   "ep": "EP-00816",
    "service": "pody",
-   "url": "https://pody.jp/player/woMdDOpTDIxhqS4HtAsS/075Rn0mmmh8i6M4yjpi6",
+   "url": "https://pody.jp/player/9AQzhKhH9FOoGcb5V7OL/TyEIwsysyv9MNYMnqmCY",
    "status": "BLOCKED",
    "note": "未対応"
   },
   {
-   "ep": "EP-05253",
+   "ep": "EP-01333",
    "service": "pody",
-   "url": "https://pody.jp/player/woMdDOpTDIxhqS4HtAsS/oZ29JORqAj0w7fUuvVX7",
+   "url": "https://pody.jp/player/4UD5sHilP15gqAc0clXN/MRHAlkgE8iuLqoOBNcRd",
    "status": "BLOCKED",
    "note": "未対応"
   },
   {
-   "ep": "EP-00663",
+   "ep": "EP-01807",
    "service": "pody",
-   "url": "https://pody.jp/player/9AQzhKhH9FOoGcb5V7OL/8Y3eaP7hvlYiNMf3v0dU",
+   "url": "https://pody.jp/player/4UD5sHilP15gqAc0clXN/Or5Ne9rDVNiCk99CVeUp",
    "status": "BLOCKED",
    "note": "未対応"
   },
   {
-   "ep": "EP-00881",
+   "ep": "EP-02251",
    "service": "pody",
-   "url": "https://pody.jp/player/sDYbQUEUe07sRv1wMI9z/kYW3fQCm8Log19akCYkG",
+   "url": "https://pody.jp/player/4UD5sHilP15gqAc0clXN/8NREc6ZHOqgRgQLvSPcU",
    "status": "BLOCKED",
    "note": "未対応"
   },
   {
-   "ep": "EP-01404",
+   "ep": "EP-02686",
    "service": "pody",
-   "url": "https://pody.jp/player/4UD5sHilP15gqAc0clXN/cie7i21ybzoZxUFl0KhY",
+   "url": "https://pody.jp/player/4UD5sHilP15gqAc0clXN/EkhZh1o7JNJxCs0v2raw",
    "status": "BLOCKED",
    "note": "未対応"
   },
   {
-   "ep": "EP-01872",
+   "ep": "EP-03158",
    "service": "pody",
-   "url": "https://pody.jp/player/4UD5sHilP15gqAc0clXN/0dtlPBqMOf9aXOiMzvkv",
+   "url": "https://pody.jp/player/4UD5sHilP15gqAc0clXN/oFAd4eQJekTKr2SPsLqv",
    "status": "BLOCKED",
    "note": "未対応"
   },
   {
-   "ep": "EP-02318",
+   "ep": "EP-03643",
    "service": "pody",
-   "url": "https://pody.jp/player/4UD5sHilP15gqAc0clXN/VPSUkxE2wYVsAZYpRboa",
+   "url": "https://pody.jp/player/4UD5sHilP15gqAc0clXN/qm1LU4C5CY5DvknsoHPV",
    "status": "BLOCKED",
    "note": "未対応"
   },
   {
-   "ep": "EP-02755",
+   "ep": "EP-04060",
    "service": "pody",
-   "url": "https://pody.jp/player/4UD5sHilP15gqAc0clXN/xKKcIIPxA4BPNy4jXA9a",
+   "url": "https://pody.jp/player/woMdDOpTDIxhqS4HtAsS/nkwFZNQWPd4c6WwwBxCM",
    "status": "BLOCKED",
    "note": "未対応"
   },
   {
-   "ep": "EP-03231",
+   "ep": "EP-00457",
    "service": "pody",
-   "url": "https://pody.jp/player/4UD5sHilP15gqAc0clXN/HOyR5K0kKc8ZklPiOJFP",
+   "url": "https://pody.jp/player/9AQzhKhH9FOoGcb5V7OL/MmQMfr4CT10KJMkZmgqv",
    "status": "BLOCKED",
    "note": "未対応"
   }
