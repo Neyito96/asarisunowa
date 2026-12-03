@@ -1,11 +1,18 @@
 {
- "generatedAt": "2026-12-03T03:06:53.598Z",
+ "generatedAt": "2026-12-03T21:11:53.887Z",
  "source": "open.spotify.com（埋め込み＋番組ページ）",
  "shows": {
   "ニュースの現場から": {
    "showId": "392h0MYfvMTndEVzf2cOvC",
    "count": 51,
    "episodes": [
+    {
+     "id": "089yydWS3ZDUW341o4FVk3",
+     "url": "https://open.spotify.com/episode/089yydWS3ZDUW341o4FVk3",
+     "title": "センター街　パルコ　ピチカート・ファイヴ　誰もが何かを語りたくなる街・渋谷",
+     "date": "2026-12-03",
+     "durationMs": 3216293
+    },
     {
      "id": "0PIjHcOvScpcBiEmuUz9wg",
      "url": "https://open.spotify.com/episode/0PIjHcOvScpcBiEmuUz9wg",
@@ -350,13 +357,6 @@
      "durationMs": 3935101
     },
     {
-     "id": "3Fh2vv0yFQh2QXtlRC9GW2",
-     "url": "https://open.spotify.com/episode/3Fh2vv0yFQh2QXtlRC9GW2",
-     "title": "（ゆるっと経済 #21）きょうは「ぐびっと」経済？変わるビール市場徹底解説　残業45時間規制についても考えます",
-     "date": "2026-10-15",
-     "durationMs": 6567468
-    },
-    {
      "id": "1vVhoMqsDDYUmpajbMtF82",
      "url": "https://open.spotify.com/episode/1vVhoMqsDDYUmpajbMtF82",
      "title": "朝日新聞ポッドキャストを紹介する2分間の音声",
@@ -369,6 +369,13 @@
    "showId": "2uG9W6CnsaNi87AfSuGe8r",
    "count": 51,
    "episodes": [
+    {
+     "id": "3N81jZOAlStybLddG1duqm",
+     "url": "https://open.spotify.com/episode/3N81jZOAlStybLddG1duqm",
+     "title": "首里城",
+     "date": "2026-12-03",
+     "durationMs": 661812
+    },
     {
      "id": "6X0h3kRjFxQKRdvgR3r3aJ",
      "url": "https://open.spotify.com/episode/6X0h3kRjFxQKRdvgR3r3aJ",
@@ -713,13 +720,6 @@
      "durationMs": 680829
     },
     {
-     "id": "487PN1FqNv7SpU4V6Gfgq3",
-     "url": "https://open.spotify.com/episode/487PN1FqNv7SpU4V6Gfgq3",
-     "title": "自律",
-     "date": "2026-09-16",
-     "durationMs": 658719
-    },
-    {
      "id": "23Q3UagtMmB8wwNgaFGF01",
      "url": "https://open.spotify.com/episode/23Q3UagtMmB8wwNgaFGF01",
      "title": "「ニュースの学校」はじまります！",
@@ -732,6 +732,13 @@
    "showId": "5Dt1uyQaJpM6hPV8aEMP3R",
    "count": 50,
    "episodes": [
+    {
+     "id": "6X2igV0msoGTnEenJo2vKi",
+     "url": "https://open.spotify.com/episode/6X2igV0msoGTnEenJo2vKi",
+     "title": "腹を割って話そう　kaeka社の件、政治資金の使われ方と集め方 #199",
+     "date": "2026-12-03",
+     "durationMs": 8024206
+    },
     {
      "id": "2QmYn80GxvqdPM1MUVLAga",
      "url": "https://open.spotify.com/episode/2QmYn80GxvqdPM1MUVLAga",
@@ -1074,13 +1081,6 @@
      "title": "（カロリーオフ）野党の存在意義はどこにある？　少数派の声は届くのか問題",
      "date": "2026-05-17",
      "durationMs": 1393829
-    },
-    {
-     "id": "3rA47a9gfPpODTRGa1Qirm",
-     "url": "https://open.spotify.com/episode/3rA47a9gfPpODTRGa1Qirm",
-     "title": "国会前デモ、「他候補中傷」文春報道…　「報道されない」問題を考えます #170",
-     "date": "2026-05-13",
-     "durationMs": 6906481
     }
    ]
   },
@@ -1445,6 +1445,13 @@
    "count": 50,
    "episodes": [
     {
+     "id": "2w73GMlq9Tq5QTmDPNAshu",
+     "url": "https://open.spotify.com/episode/2w73GMlq9Tq5QTmDPNAshu",
+     "title": "（WEB編集）文春オンライン編集長と語り合う　タイトル案はAIも参考に…楽しいweb編集の世界",
+     "date": "2026-12-03",
+     "durationMs": 3471309
+    },
+    {
      "id": "1oV4MVPqloAvEA20S6iSeQ",
      "url": "https://open.spotify.com/episode/1oV4MVPqloAvEA20S6iSeQ",
      "title": "（同性婚 #2）「じきに治るよ」言った母　やがてくれた手紙「1人で苦しませたこと許して」",
@@ -1786,13 +1793,6 @@
      "title": "（天声人語 #5）天声人語ができるまで、心憎い壁打ち相手",
      "date": "2026-09-22",
      "durationMs": 1627121
-    },
-    {
-     "id": "4xpBz3C38YtKTXUBJ7W4Mw",
-     "url": "https://open.spotify.com/episode/4xpBz3C38YtKTXUBJ7W4Mw",
-     "title": "（編集マニア #49）紙面に突如現れた鳥　時間が経ったから引き出せたペア交代の舞台裏",
-     "date": "2026-09-21",
-     "durationMs": 4260819
     }
    ]
   },
@@ -2143,6 +2143,13 @@
    "count": 49,
    "episodes": [
     {
+     "id": "0F7ArmN7LfmcTqTyewsUIW",
+     "url": "https://open.spotify.com/episode/0F7ArmN7LfmcTqTyewsUIW",
+     "title": "（アラサー）新語・流行語と2026年を振り返る　setlog、旅行のときによさそう",
+     "date": "2026-12-03",
+     "durationMs": 1860000
+    },
+    {
      "id": "4yMZJVKqgQNS5rZ6yCjUyn",
      "url": "https://open.spotify.com/episode/4yMZJVKqgQNS5rZ6yCjUyn",
      "title": "（よりみ知）市長の産休、子連れ市議から考える　誰かをケアすること、生活者の視点が軽視されていないか？　スナックよりみ知12月号",
@@ -2477,13 +2484,6 @@
      "title": "（1on1）フジヤマ記者、キナバル登頂　斎藤健一郎さん",
      "date": "2026-10-04",
      "durationMs": 6235797
-    },
-    {
-     "id": "3EO4BNLcuH1d6JIdotrsaV",
-     "url": "https://open.spotify.com/episode/3EO4BNLcuH1d6JIdotrsaV",
-     "title": "（ノーミライ #7）異彩を超えてもはや異常や、というお話",
-     "date": "2026-10-02",
-     "durationMs": 2178292
     }
    ]
   }

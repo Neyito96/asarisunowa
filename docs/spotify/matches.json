@@ -1,56 +1,19 @@
 {
  "summary": {
-  "generatedAt": "2026-12-03T03:12:14.145Z",
-  "spotifyGeneratedAt": "2026-12-03T03:06:53.598Z",
+  "generatedAt": "2026-12-03T21:17:22.039Z",
+  "spotifyGeneratedAt": "2026-12-03T21:11:53.887Z",
   "ledgerRows": 6190,
-  "ledgerSpotifyEmpty": 16,
-  "verified": 5,
+  "ledgerSpotifyEmpty": 11,
+  "verified": 0,
   "counts": {
-   "VERIFIED": 5,
-   "VERIFIED_SAME": 272,
-   "NO_ROW": 12,
-   "CANDIDATE": 59,
+   "NO_ROW": 17,
+   "VERIFIED_SAME": 273,
+   "CANDIDATE": 58,
    "HOLD": 1
   },
   "emptyNotInSpotifyList": 1
  },
- "verified": [
-  {
-   "ep": "EP-06811",
-   "url": "https://open.spotify.com/episode/0PIjHcOvScpcBiEmuUz9wg",
-   "show": "ニュースの現場から",
-   "title": "（同性婚 #1）最高裁「統一判断」はいつ？　結婚の選択肢が「そもそもない」不平等はなぜ",
-   "spotifyDate": "2026-12-02"
-  },
-  {
-   "ep": "EP-06814",
-   "url": "https://open.spotify.com/episode/6X0h3kRjFxQKRdvgR3r3aJ",
-   "show": "ニュースの学校",
-   "title": "原発リプレース",
-   "spotifyDate": "2026-12-02"
-  },
-  {
-   "ep": "EP-06813",
-   "url": "https://open.spotify.com/episode/48WKeybF98JlMw6SNXf1AJ",
-   "show": "スポンジ",
-   "title": "（野球 #7）秋は明治神宮大会が実はアツい！投手に粒ぞろいの高校も「学生最後」を飾る大学も",
-   "spotifyDate": "2026-12-02"
-  },
-  {
-   "ep": "EP-06812",
-   "url": "https://open.spotify.com/episode/1oV4MVPqloAvEA20S6iSeQ",
-   "show": "MEDIA TALK",
-   "title": "（同性婚 #2）「じきに治るよ」言った母　やがてくれた手紙「1人で苦しませたこと許して」",
-   "spotifyDate": "2026-12-02"
-  },
-  {
-   "ep": "EP-06815",
-   "url": "https://open.spotify.com/episode/4yMZJVKqgQNS5rZ6yCjUyn",
-   "show": "ドーナツ",
-   "title": "（よりみ知）市長の産休、子連れ市議から考える　誰かをケアすること、生活者の視点が軽視されていないか？　スナックよりみ知12月号",
-   "spotifyDate": "2026-12-02"
-  }
- ],
+ "verified": [],
  "others": [
   {
    "show": "ニュースの現場から",
@@ -678,17 +641,6 @@
    "gap": 104.17100000000005
   },
   {
-   "show": "報談",
-   "url": "https://open.spotify.com/episode/3rA47a9gfPpODTRGa1Qirm",
-   "title": "国会前デモ、「他候補中傷」文春報道…　「報道されない」問題を考えます #170",
-   "spotifyDate": "2026-05-13",
-   "ep": "EP-00889",
-   "status": "CANDIDATE",
-   "reason": "題名・日付は一致・長さが合わない",
-   "same": true,
-   "gap": 164.51900000000023
-  },
-  {
    "show": "スポンジ",
    "url": "https://open.spotify.com/episode/5oTkiAL8jcJpW0Ag0r94aF",
    "title": "（サッカー #34）買い叩かれるか、世界と渡り合うか　秋開幕でJリーグに起きた異変",
@@ -813,51 +765,6 @@
    "status": "CANDIDATE",
    "reason": "題名・日付は一致・長さが合わない",
    "spotifyUrl": "https://open.spotify.com/episode/2QmYn80GxvqdPM1MUVLAga"
-  },
-  {
-   "ep": "EP-06811",
-   "show": "ニュースの現場から",
-   "title": "（同性婚 #1）最高裁「統一判断」はいつ？　結婚の選択肢が「そもそもない」不平等はなぜ",
-   "published": "2026/12/03 04:00",
-   "status": "VERIFIED",
-   "reason": "番組ID・題名・日付・長さが一致",
-   "spotifyUrl": "https://open.spotify.com/episode/0PIjHcOvScpcBiEmuUz9wg"
-  },
-  {
-   "ep": "EP-06812",
-   "show": "MEDIA TALK",
-   "title": "（同性婚 #2）「じきに治るよ」言った母　やがてくれた手紙「1人で苦しませたこと許して」",
-   "published": "2026/12/03 04:00",
-   "status": "VERIFIED",
-   "reason": "番組ID・題名・日付・長さが一致",
-   "spotifyUrl": "https://open.spotify.com/episode/1oV4MVPqloAvEA20S6iSeQ"
-  },
-  {
-   "ep": "EP-06813",
-   "show": "スポンジ",
-   "title": "（野球 #7）秋は明治神宮大会が実はアツい！投手に粒ぞろいの高校も「学生最後」を飾る大学も",
-   "published": "2026/12/03 04:00",
-   "status": "VERIFIED",
-   "reason": "番組ID・題名・日付・長さが一致",
-   "spotifyUrl": "https://open.spotify.com/episode/48WKeybF98JlMw6SNXf1AJ"
-  },
-  {
-   "ep": "EP-06814",
-   "show": "ニュースの学校",
-   "title": "原発リプレース",
-   "published": "2026/12/03 04:00",
-   "status": "VERIFIED",
-   "reason": "番組ID・題名・日付が一致・長さは番組ごとの一定差（Spotify版が約44秒短い）",
-   "spotifyUrl": "https://open.spotify.com/episode/6X0h3kRjFxQKRdvgR3r3aJ"
-  },
-  {
-   "ep": "EP-06815",
-   "show": "ドーナツ",
-   "title": "（よりみ知）市長の産休、子連れ市議から考える　誰かをケアすること、生活者の視点が軽視されていないか？　スナックよりみ知12月号",
-   "published": "2026/12/03 04:00",
-   "status": "VERIFIED",
-   "reason": "番組ID・題名・日付・長さが一致",
-   "spotifyUrl": "https://open.spotify.com/episode/4yMZJVKqgQNS5rZ6yCjUyn"
   }
  ]
 }
