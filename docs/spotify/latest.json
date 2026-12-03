@@ -1,11 +1,18 @@
 {
- "generatedAt": "2026-12-02T17:02:16.500Z",
+ "generatedAt": "2026-12-03T03:06:53.598Z",
  "source": "open.spotify.com（埋め込み＋番組ページ）",
  "shows": {
   "ニュースの現場から": {
    "showId": "392h0MYfvMTndEVzf2cOvC",
    "count": 51,
    "episodes": [
+    {
+     "id": "0PIjHcOvScpcBiEmuUz9wg",
+     "url": "https://open.spotify.com/episode/0PIjHcOvScpcBiEmuUz9wg",
+     "title": "（同性婚 #1）最高裁「統一判断」はいつ？　結婚の選択肢が「そもそもない」不平等はなぜ",
+     "date": "2026-12-02",
+     "durationMs": 3435156
+    },
     {
      "id": "4UNthp62NhN2jDanusg5ce",
      "url": "https://open.spotify.com/episode/4UNthp62NhN2jDanusg5ce",
@@ -350,13 +357,6 @@
      "durationMs": 6567468
     },
     {
-     "id": "3efx4psot6vBGhmS150U71",
-     "url": "https://open.spotify.com/episode/3efx4psot6vBGhmS150U71",
-     "title": "（ON GOING）東京は無償だけど、千葉では「けっこうな額」　保育料格差に悩む親たち",
-     "date": "2026-10-14",
-     "durationMs": 2659912
-    },
-    {
      "id": "1vVhoMqsDDYUmpajbMtF82",
      "url": "https://open.spotify.com/episode/1vVhoMqsDDYUmpajbMtF82",
      "title": "朝日新聞ポッドキャストを紹介する2分間の音声",
@@ -369,6 +369,13 @@
    "showId": "2uG9W6CnsaNi87AfSuGe8r",
    "count": 51,
    "episodes": [
+    {
+     "id": "6X0h3kRjFxQKRdvgR3r3aJ",
+     "url": "https://open.spotify.com/episode/6X0h3kRjFxQKRdvgR3r3aJ",
+     "title": "原発リプレース",
+     "date": "2026-12-02",
+     "durationMs": 869259
+    },
     {
      "id": "3lZkRvCP9hb142LCUBoNfd",
      "url": "https://open.spotify.com/episode/3lZkRvCP9hb142LCUBoNfd",
@@ -711,13 +718,6 @@
      "title": "自律",
      "date": "2026-09-16",
      "durationMs": 658719
-    },
-    {
-     "id": "7GOD4upNHFPFmR1vNMZuuF",
-     "url": "https://open.spotify.com/episode/7GOD4upNHFPFmR1vNMZuuF",
-     "title": "フーシ",
-     "date": "2026-09-15",
-     "durationMs": 836100
     },
     {
      "id": "23Q3UagtMmB8wwNgaFGF01",
@@ -1089,6 +1089,13 @@
    "count": 50,
    "episodes": [
     {
+     "id": "48WKeybF98JlMw6SNXf1AJ",
+     "url": "https://open.spotify.com/episode/48WKeybF98JlMw6SNXf1AJ",
+     "title": "（野球 #7）秋は明治神宮大会が実はアツい！投手に粒ぞろいの高校も「学生最後」を飾る大学も",
+     "date": "2026-12-02",
+     "durationMs": 2866608
+    },
+    {
      "id": "52Ds4gXy3qsvgCyae8D4h3",
      "url": "https://open.spotify.com/episode/52Ds4gXy3qsvgCyae8D4h3",
      "title": "（バスケ #56 ウインターカップ女子）選手層厚い京都精華、攻めるディフェンス大阪薫英　今年の展望は",
@@ -1430,13 +1437,6 @@
      "title": "（サッカー・W杯）スペイン VS. アルゼンチン 　決勝展望とルールをねじ曲げたFIFA決定に思うこと",
      "date": "2026-07-17",
      "durationMs": 3946379
-    },
-    {
-     "id": "0TZZZUWrkZI36QYTwMi1CY",
-     "url": "https://open.spotify.com/episode/0TZZZUWrkZI36QYTwMi1CY",
-     "title": "（バスケ・Ｗ杯アジア予選）速攻いかせた中国戦　怒濤のラスト、ミス響いた韓国戦  #2300",
-     "date": "2026-07-10",
-     "durationMs": 3565729
     }
    ]
   },
@@ -1444,6 +1444,13 @@
    "showId": "0yhef9ORZkUZs9ZeotdCSY",
    "count": 50,
    "episodes": [
+    {
+     "id": "1oV4MVPqloAvEA20S6iSeQ",
+     "url": "https://open.spotify.com/episode/1oV4MVPqloAvEA20S6iSeQ",
+     "title": "（同性婚 #2）「じきに治るよ」言った母　やがてくれた手紙「1人で苦しませたこと許して」",
+     "date": "2026-12-02",
+     "durationMs": 3358165
+    },
     {
      "id": "2FRncwHDs67Z98cJXZeG68",
      "url": "https://open.spotify.com/episode/2FRncwHDs67Z98cJXZeG68",
@@ -1786,13 +1793,6 @@
      "title": "（編集マニア #49）紙面に突如現れた鳥　時間が経ったから引き出せたペア交代の舞台裏",
      "date": "2026-09-21",
      "durationMs": 4260819
-    },
-    {
-     "id": "4keg7hnmGipq3MElIHwW6G",
-     "url": "https://open.spotify.com/episode/4keg7hnmGipq3MElIHwW6G",
-     "title": "（MT）紙の書籍が復権しているかもしれない件",
-     "date": "2026-09-20",
-     "durationMs": 2145592
     }
    ]
   },
@@ -2143,6 +2143,13 @@
    "count": 49,
    "episodes": [
     {
+     "id": "4yMZJVKqgQNS5rZ6yCjUyn",
+     "url": "https://open.spotify.com/episode/4yMZJVKqgQNS5rZ6yCjUyn",
+     "title": "（よりみ知）市長の産休、子連れ市議から考える　誰かをケアすること、生活者の視点が軽視されていないか？　スナックよりみ知12月号",
+     "date": "2026-12-02",
+     "durationMs": 4506491
+    },
+    {
      "id": "5McWbYqtOJPHEKaDWt8KW6",
      "url": "https://open.spotify.com/episode/5McWbYqtOJPHEKaDWt8KW6",
      "title": "（ポすすめ）雨雲ラジオ",
@@ -2477,13 +2484,6 @@
      "title": "（ノーミライ #7）異彩を超えてもはや異常や、というお話",
      "date": "2026-10-02",
      "durationMs": 2178292
-    },
-    {
-     "id": "55eXC7eMQaDt8rklMmwCmC",
-     "url": "https://open.spotify.com/episode/55eXC7eMQaDt8rklMmwCmC",
-     "title": "（よりみち）18歳の偏差値が全て？　学歴ネタ動画から考える、低学歴社会ニッポン　スナックよりみ知10月号）",
-     "date": "2026-09-30",
-     "durationMs": 4992819
     }
    ]
   }
