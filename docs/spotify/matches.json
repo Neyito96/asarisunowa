@@ -1,49 +1,19 @@
 {
  "summary": {
-  "generatedAt": "2026-12-04T04:53:45.579Z",
-  "spotifyGeneratedAt": "2026-12-04T04:48:18.062Z",
+  "generatedAt": "2026-12-04T10:54:35.579Z",
+  "spotifyGeneratedAt": "2026-12-04T10:49:12.462Z",
   "ledgerRows": 6195,
-  "ledgerSpotifyEmpty": 16,
-  "verified": 4,
+  "ledgerSpotifyEmpty": 12,
+  "verified": 0,
   "counts": {
-   "VERIFIED": 4,
-   "VERIFIED_SAME": 273,
+   "VERIFIED_SAME": 277,
    "NO_ROW": 12,
    "CANDIDATE": 58,
    "HOLD": 1
   },
   "emptyNotInSpotifyList": 1
  },
- "verified": [
-  {
-   "ep": "EP-06816",
-   "url": "https://open.spotify.com/episode/089yydWS3ZDUW341o4FVk3",
-   "show": "ニュースの現場から",
-   "title": "センター街　パルコ　ピチカート・ファイヴ　誰もが何かを語りたくなる街・渋谷",
-   "spotifyDate": "2026-12-03"
-  },
-  {
-   "ep": "EP-06818",
-   "url": "https://open.spotify.com/episode/3N81jZOAlStybLddG1duqm",
-   "show": "ニュースの学校",
-   "title": "首里城",
-   "spotifyDate": "2026-12-03"
-  },
-  {
-   "ep": "EP-06817",
-   "url": "https://open.spotify.com/episode/2w73GMlq9Tq5QTmDPNAshu",
-   "show": "MEDIA TALK",
-   "title": "（WEB編集）文春オンライン編集長と語り合う　タイトル案はAIも参考に…楽しいweb編集の世界",
-   "spotifyDate": "2026-12-03"
-  },
-  {
-   "ep": "EP-06819",
-   "url": "https://open.spotify.com/episode/0F7ArmN7LfmcTqTyewsUIW",
-   "show": "ドーナツ",
-   "title": "（アラサー）新語・流行語と2026年を振り返る　setlog、旅行のときによさそう",
-   "spotifyDate": "2026-12-03"
-  }
- ],
+ "verified": [],
  "others": [
   {
    "show": "ニュースの現場から",
@@ -795,42 +765,6 @@
    "status": "CANDIDATE",
    "reason": "題名・日付は一致・長さが合わない",
    "spotifyUrl": "https://open.spotify.com/episode/2QmYn80GxvqdPM1MUVLAga"
-  },
-  {
-   "ep": "EP-06816",
-   "show": "ニュースの現場から",
-   "title": "センター街　パルコ　ピチカート・ファイヴ　誰もが何かを語りたくなる街・渋谷",
-   "published": "2026/12/04 04:00",
-   "status": "VERIFIED",
-   "reason": "番組ID・題名・日付・長さが一致",
-   "spotifyUrl": "https://open.spotify.com/episode/089yydWS3ZDUW341o4FVk3"
-  },
-  {
-   "ep": "EP-06817",
-   "show": "MEDIA TALK",
-   "title": "（WEB編集）文春オンライン編集長と語り合う　タイトル案はAIも参考に…楽しいweb編集の世界",
-   "published": "2026/12/04 04:00",
-   "status": "VERIFIED",
-   "reason": "番組ID・題名・日付・長さが一致",
-   "spotifyUrl": "https://open.spotify.com/episode/2w73GMlq9Tq5QTmDPNAshu"
-  },
-  {
-   "ep": "EP-06818",
-   "show": "ニュースの学校",
-   "title": "首里城",
-   "published": "2026/12/04 04:00",
-   "status": "VERIFIED",
-   "reason": "番組ID・題名・日付が一致・長さは番組ごとの一定差（Spotify版が約44秒短い）",
-   "spotifyUrl": "https://open.spotify.com/episode/3N81jZOAlStybLddG1duqm"
-  },
-  {
-   "ep": "EP-06819",
-   "show": "ドーナツ",
-   "title": "（アラサー）新語・流行語と2026年を振り返る　setlog、旅行のときによさそう",
-   "published": "2026/12/04 04:00",
-   "status": "VERIFIED",
-   "reason": "番組ID・題名・日付・長さが一致",
-   "spotifyUrl": "https://open.spotify.com/episode/0F7ArmN7LfmcTqTyewsUIW"
   },
   {
    "ep": "EP-06820",
