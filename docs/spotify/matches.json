@@ -1,19 +1,49 @@
 {
  "summary": {
-  "generatedAt": "2026-12-03T21:17:22.039Z",
-  "spotifyGeneratedAt": "2026-12-03T21:11:53.887Z",
-  "ledgerRows": 6190,
-  "ledgerSpotifyEmpty": 11,
-  "verified": 0,
+  "generatedAt": "2026-12-04T04:53:45.579Z",
+  "spotifyGeneratedAt": "2026-12-04T04:48:18.062Z",
+  "ledgerRows": 6195,
+  "ledgerSpotifyEmpty": 16,
+  "verified": 4,
   "counts": {
-   "NO_ROW": 17,
+   "VERIFIED": 4,
    "VERIFIED_SAME": 273,
+   "NO_ROW": 12,
    "CANDIDATE": 58,
    "HOLD": 1
   },
   "emptyNotInSpotifyList": 1
  },
- "verified": [],
+ "verified": [
+  {
+   "ep": "EP-06816",
+   "url": "https://open.spotify.com/episode/089yydWS3ZDUW341o4FVk3",
+   "show": "ニュースの現場から",
+   "title": "センター街　パルコ　ピチカート・ファイヴ　誰もが何かを語りたくなる街・渋谷",
+   "spotifyDate": "2026-12-03"
+  },
+  {
+   "ep": "EP-06818",
+   "url": "https://open.spotify.com/episode/3N81jZOAlStybLddG1duqm",
+   "show": "ニュースの学校",
+   "title": "首里城",
+   "spotifyDate": "2026-12-03"
+  },
+  {
+   "ep": "EP-06817",
+   "url": "https://open.spotify.com/episode/2w73GMlq9Tq5QTmDPNAshu",
+   "show": "MEDIA TALK",
+   "title": "（WEB編集）文春オンライン編集長と語り合う　タイトル案はAIも参考に…楽しいweb編集の世界",
+   "spotifyDate": "2026-12-03"
+  },
+  {
+   "ep": "EP-06819",
+   "url": "https://open.spotify.com/episode/0F7ArmN7LfmcTqTyewsUIW",
+   "show": "ドーナツ",
+   "title": "（アラサー）新語・流行語と2026年を振り返る　setlog、旅行のときによさそう",
+   "spotifyDate": "2026-12-03"
+  }
+ ],
  "others": [
   {
    "show": "ニュースの現場から",
@@ -111,6 +141,17 @@
    "ep": "EP-00093 EP-00686",
    "status": "HOLD",
    "reason": "同じ番組に同じ題名の行が複数"
+  },
+  {
+   "show": "報談",
+   "url": "https://open.spotify.com/episode/6X2igV0msoGTnEenJo2vKi",
+   "title": "腹を割って話そう　kaeka社の件、政治資金の使われ方と集め方 #199",
+   "spotifyDate": "2026-12-03",
+   "ep": "EP-06820",
+   "status": "CANDIDATE",
+   "reason": "題名・日付は一致・長さが合わない",
+   "same": false,
+   "gap": 59.79399999999987
   },
   {
    "show": "報談",
@@ -630,17 +671,6 @@
    "gap": 164.41200000000026
   },
   {
-   "show": "報談",
-   "url": "https://open.spotify.com/episode/1rBmW2vUy9qttOOUkBQ1pN",
-   "title": "（カロリーオフ）野党の存在意義はどこにある？　少数派の声は届くのか問題",
-   "spotifyDate": "2026-05-17",
-   "ep": "EP-00888",
-   "status": "CANDIDATE",
-   "reason": "題名・日付は一致・長さが合わない",
-   "same": true,
-   "gap": 104.17100000000005
-  },
-  {
    "show": "スポンジ",
    "url": "https://open.spotify.com/episode/5oTkiAL8jcJpW0Ag0r94aF",
    "title": "（サッカー #34）買い叩かれるか、世界と渡り合うか　秋開幕でJリーグに起きた異変",
@@ -765,6 +795,51 @@
    "status": "CANDIDATE",
    "reason": "題名・日付は一致・長さが合わない",
    "spotifyUrl": "https://open.spotify.com/episode/2QmYn80GxvqdPM1MUVLAga"
+  },
+  {
+   "ep": "EP-06816",
+   "show": "ニュースの現場から",
+   "title": "センター街　パルコ　ピチカート・ファイヴ　誰もが何かを語りたくなる街・渋谷",
+   "published": "2026/12/04 04:00",
+   "status": "VERIFIED",
+   "reason": "番組ID・題名・日付・長さが一致",
+   "spotifyUrl": "https://open.spotify.com/episode/089yydWS3ZDUW341o4FVk3"
+  },
+  {
+   "ep": "EP-06817",
+   "show": "MEDIA TALK",
+   "title": "（WEB編集）文春オンライン編集長と語り合う　タイトル案はAIも参考に…楽しいweb編集の世界",
+   "published": "2026/12/04 04:00",
+   "status": "VERIFIED",
+   "reason": "番組ID・題名・日付・長さが一致",
+   "spotifyUrl": "https://open.spotify.com/episode/2w73GMlq9Tq5QTmDPNAshu"
+  },
+  {
+   "ep": "EP-06818",
+   "show": "ニュースの学校",
+   "title": "首里城",
+   "published": "2026/12/04 04:00",
+   "status": "VERIFIED",
+   "reason": "番組ID・題名・日付が一致・長さは番組ごとの一定差（Spotify版が約44秒短い）",
+   "spotifyUrl": "https://open.spotify.com/episode/3N81jZOAlStybLddG1duqm"
+  },
+  {
+   "ep": "EP-06819",
+   "show": "ドーナツ",
+   "title": "（アラサー）新語・流行語と2026年を振り返る　setlog、旅行のときによさそう",
+   "published": "2026/12/04 04:00",
+   "status": "VERIFIED",
+   "reason": "番組ID・題名・日付・長さが一致",
+   "spotifyUrl": "https://open.spotify.com/episode/0F7ArmN7LfmcTqTyewsUIW"
+  },
+  {
+   "ep": "EP-06820",
+   "show": "報談",
+   "title": "腹を割って話そう　kaeka社の件、政治資金の使われ方と集め方 #199",
+   "published": "2026/12/04 04:00",
+   "status": "CANDIDATE",
+   "reason": "題名・日付は一致・長さが合わない",
+   "spotifyUrl": "https://open.spotify.com/episode/6X2igV0msoGTnEenJo2vKi"
   }
  ]
 }

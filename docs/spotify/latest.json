@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T21:11:53.887Z",
+ "generatedAt": "2026-12-04T04:48:18.062Z",
  "source": "open.spotify.com（埋め込み＋番組ページ）",
  "shows": {
   "ニュースの現場から": {
@@ -730,7 +730,7 @@
   },
   "報談": {
    "showId": "5Dt1uyQaJpM6hPV8aEMP3R",
-   "count": 50,
+   "count": 49,
    "episodes": [
     {
      "id": "6X2igV0msoGTnEenJo2vKi",
@@ -1074,13 +1074,6 @@
      "title": "結論としては、日本ヤバくない？　米中首脳会談を振り返る #171",
      "date": "2026-05-20",
      "durationMs": 6890588
-    },
-    {
-     "id": "1rBmW2vUy9qttOOUkBQ1pN",
-     "url": "https://open.spotify.com/episode/1rBmW2vUy9qttOOUkBQ1pN",
-     "title": "（カロリーオフ）野党の存在意義はどこにある？　少数派の声は届くのか問題",
-     "date": "2026-05-17",
-     "durationMs": 1393829
     }
    ]
   },
