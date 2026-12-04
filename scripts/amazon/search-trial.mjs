@@ -59,34 +59,41 @@ export function judge(target, showId, cands) {
 }
 
 // 検索結果ページの回リンクを読む（evaluate で動かすので、この関数の中だけで完結させる）
+// 検索画面は shadow DOM（music-* の部品）の中にリンクがあることがあるので、shadow の中までたどる。
 export function readEpisodeLinks(doc) {
   const DATE = /(\d{4}年\d{1,2}月\d{1,2}日)/;
+  const all = []; const walk = (root) => { root.querySelectorAll('*').forEach((el) => { all.push(el); if (el.shadowRoot) walk(el.shadowRoot); }); }; walk(doc);
+  const textOf = (el) => String(el.innerText || el.textContent || '');
   const out = [];
-  doc.querySelectorAll('a[href*="/episodes/"]').forEach((a) => {
-    const href = (a.getAttribute('href') || '').split('?')[0];
+  all.forEach((a) => {
+    const href = ((a.getAttribute && (a.getAttribute('href') || a.getAttribute('primary-href') || a.getAttribute('primary-link'))) || '').split('?')[0];
     const m = href.match(/\/podcasts\/([0-9a-f-]{36})\/episodes\/([0-9a-f-]{36})/); if (!m) return;
-    let date = '', n = a.parentElement;
-    for (let i = 0; i < 6 && n && !date; i++) { const d = String(n.innerText || '').match(DATE); if (d) date = d[1]; n = n.parentElement; }
-    out.push({ podcastId: m[1], episodeId: m[2], url: (/^https?:/.test(href) ? '' : location.origin) + href, title: String(a.innerText || a.getAttribute('aria-label') || a.getAttribute('title') || '').trim().split('\n')[0], date });
+    let date = '', n = a.parentElement || (a.getRootNode && a.getRootNode().host);
+    for (let i = 0; i < 6 && n && !date; i++) { const d = textOf(n).match(DATE); if (d) date = d[1]; n = n.parentElement || (n.getRootNode && n.getRootNode().host); }
+    const title = String(a.getAttribute('primary-text') || textOf(a) || a.getAttribute('aria-label') || a.getAttribute('title') || '').trim().split('\n')[0];
+    out.push({ podcastId: m[1], episodeId: m[2], url: (/^https?:/.test(href) ? '' : location.origin) + href, title, date });
   });
   return out;
 }
 
 async function search(page, query) {
   await page.goto(`https://music.amazon.co.jp/search/${encodeURIComponent(query)}?filter=IsLibrary%7Cfalse&sc=none`, { waitUntil: 'domcontentloaded', timeout: 60000 });
-  try { await page.waitForSelector('a[href*="/episodes/"]', { timeout: 25000, state: 'attached' }); } catch { /* 回が出ない検索もある */ }
-  await page.waitForTimeout(2500);
+  try { await page.waitForLoadState('networkidle', { timeout: 20000 }); } catch { /* 続ける */ }
+  await page.waitForTimeout(4000);
   for (let i = 0; i < 3; i++) { await page.mouse.wheel(0, 2500); await page.waitForTimeout(800); }   // 下の段（ポッドキャストのエピソード）を出す
   return page.evaluate(`(${readEpisodeLinks.toString()})(document)`);
 }
 
-// 画面のようすを短く記録する（最初の1件だけ。うまく行かないときの手がかり）
+// 画面のようすを短く記録する（うまく行かないときの手がかり。shadow DOM の中も数える）
 async function diagnose(page, file) {
   try { await page.screenshot({ path: file, fullPage: false }); } catch { /* 無視 */ }
   return page.evaluate(() => {
-    const hrefs = [...document.querySelectorAll('a[href]')].map((a) => (a.getAttribute('href') || '').split('?')[0].replace(/[0-9a-f-]{36}/g, '{id}').replace(/\/[^/]*%[^/]*$/, '/{slug}'));
-    const kinds = {}; hrefs.forEach((h) => { const k = h.split('/').slice(0, 4).join('/'); kinds[k] = (kinds[k] || 0) + 1; });
-    return { url: location.href.replace(/\?.*$/, ''), title: document.title, links: hrefs.length, linkKinds: kinds, text: String(document.body.innerText || '').replace(/\s+/g, ' ').slice(0, 600) };
+    const all = []; const walk = (root) => { root.querySelectorAll('*').forEach((el) => { all.push(el); if (el.shadowRoot) walk(el.shadowRoot); }); }; walk(document);
+    const tags = {}; all.forEach((el) => { const t = el.tagName.toLowerCase(); if (t.includes('-')) tags[t] = (tags[t] || 0) + 1; });
+    const hrefs = all.map((el) => (el.getAttribute('href') || el.getAttribute('primary-href') || '')).filter(Boolean).map((h) => h.split('?')[0].replace(/[0-9a-f-]{36}/g, '{id}').replace(/\/[^/]*%[^/]*$/, '/{slug}'));
+    const kinds = {}; hrefs.forEach((h) => { const k = h.split('/').slice(0, 6).join('/'); kinds[k] = (kinds[k] || 0) + 1; });
+    const deepText = all.filter((el) => el.shadowRoot).map((el) => String(el.shadowRoot.textContent || '')).join(' ');
+    return { url: location.href.replace(/\?.*$/, ''), title: document.title, elements: all.length, customTags: tags, links: hrefs.length, linkKinds: kinds, text: String(document.body.innerText || '').replace(/\s+/g, ' ').slice(0, 1200), shadowText: deepText.replace(/\s+/g, ' ').slice(0, 1200) };
   });
 }
 
@@ -104,7 +111,7 @@ async function main() {
     for (const q of [t.title, `${show} ${t.title}`]) {   // 題名だけ → 番組名つき
       let cands = [], error = '';
       try { cands = await search(page, q); } catch (e) { error = String(e.message || e).split('\n')[0].slice(0, 160); }
-      if (i === 0 && !diag) diag = await diagnose(page, 'amazon-search-trial-first.png');
+      if (i < 2) (diag = diag || []).push({ query: q, ...(await diagnose(page, `amazon-search-trial-${i}-${tried.length}.png`)) });
       r = error ? { status: 'ERROR', error } : judge(t, showId, cands);
       tried.push({ query: q === t.title ? '題名' : '番組名+題名', status: r.status, hits: cands.length });
       if (r.status === 'MATCH' || r.status === 'MULTI') break;
