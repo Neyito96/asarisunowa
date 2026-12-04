@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "version": "POSU-1",
- "generatedAt": "2026-12-04T08:23:59.319Z",
+ "generatedAt": "2026-12-04T17:26:29.197Z",
  "submitEnabled": true,
  "cards": [
   {
@@ -497,6 +497,24 @@
      "epId": "",
      "verifiedAt": "2026-11-28",
      "program": "イシュミナのPodcast",
+     "relation": "ポすすめ返し（ポすすめを受けて番組が配信した回）"
+    }
+   ],
+   "specials": []
+  },
+  {
+   "podcastId": "24",
+   "podcastTitle": "雨雲ラジオ | ひとり出版社とアフリカと",
+   "introductions": [],
+   "replies": [
+    {
+     "title": "#233_「朝ポキ」で雨雲ラジオを紹介いただいて感激",
+     "date": "2026-12-03",
+     "href": "https://open.spotify.com/episode/3rVcAN5C96W7y9gSbI7yzD?si=IIuTDe8XSR-wj7ftRqRENQ&utm_source=copy-link&sci=spotify%3Acard-config%3A2eWBky7DC3St4Mgrwp0ix6",
+     "library": false,
+     "epId": "",
+     "verifiedAt": "2026-12-04",
+     "program": "雨雲ラジオ | ひとり出版社とアフリカと",
      "relation": "ポすすめ返し（ポすすめを受けて番組が配信した回）"
     }
    ],
