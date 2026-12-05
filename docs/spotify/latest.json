@@ -1,11 +1,18 @@
 {
- "generatedAt": "2026-12-04T10:49:12.462Z",
+ "generatedAt": "2026-12-05T03:05:07.061Z",
  "source": "open.spotify.com（埋め込み＋番組ページ）",
  "shows": {
   "ニュースの現場から": {
    "showId": "392h0MYfvMTndEVzf2cOvC",
    "count": 51,
    "episodes": [
+    {
+     "id": "0k4F9rHCFwIGuiXIgG4M68",
+     "url": "https://open.spotify.com/episode/0k4F9rHCFwIGuiXIgG4M68",
+     "title": "（ポリレビ #22）防衛費の増額幅、高市政権内部で綱引き　東京一極集中の税収、地方に回せる？",
+     "date": "2026-12-04",
+     "durationMs": 3858033
+    },
     {
      "id": "089yydWS3ZDUW341o4FVk3",
      "url": "https://open.spotify.com/episode/089yydWS3ZDUW341o4FVk3",
@@ -348,13 +355,6 @@
      "title": "（大阪目線 #7）「いびきがうるさい」から婚約破棄まで…裁判沙汰の末に　司法記者がみた人間ドラマ",
      "date": "2026-10-17",
      "durationMs": 4291371
-    },
-    {
-     "id": "5QuET06pTf7Hmsq6dnotvh",
-     "url": "https://open.spotify.com/episode/5QuET06pTf7Hmsq6dnotvh",
-     "title": "（ポリレビ #15）簗大臣の更迭、問題の本質はここだ／米国がロシアに肩入れし問われる日本外交",
-     "date": "2026-10-16",
-     "durationMs": 3935101
     },
     {
      "id": "1vVhoMqsDDYUmpajbMtF82",
@@ -1082,6 +1082,13 @@
    "count": 50,
    "episodes": [
     {
+     "id": "0PLgvfIxWeQeuy5mwFsLas",
+     "url": "https://open.spotify.com/episode/0PLgvfIxWeQeuy5mwFsLas",
+     "title": "（相撲 #36）大の里が連覇「来年も横綱2人で引っ張りたい」　盛り上げた若元春・若隆景きょうだい",
+     "date": "2026-12-04",
+     "durationMs": 2330010
+    },
+    {
      "id": "48WKeybF98JlMw6SNXf1AJ",
      "url": "https://open.spotify.com/episode/48WKeybF98JlMw6SNXf1AJ",
      "title": "（野球 #7）秋は明治神宮大会が実はアツい！投手に粒ぞろいの高校も「学生最後」を飾る大学も",
@@ -1423,13 +1430,6 @@
      "title": "（フィギュア）衣装、露出なのか表現なのか　女性アスリートの言えない悩み #2307",
      "date": "2026-07-17",
      "durationMs": 3746216
-    },
-    {
-     "id": "4BDksmdPPtwvuMEUPRSfEa",
-     "url": "https://open.spotify.com/episode/4BDksmdPPtwvuMEUPRSfEa",
-     "title": "（サッカー・W杯）スペイン VS. アルゼンチン 　決勝展望とルールをねじ曲げたFIFA決定に思うこと",
-     "date": "2026-07-17",
-     "durationMs": 3946379
     }
    ]
   },
@@ -2136,6 +2136,13 @@
    "count": 49,
    "episodes": [
     {
+     "id": "2x1BXdVdxC7nYrBep2FAmg",
+     "url": "https://open.spotify.com/episode/2x1BXdVdxC7nYrBep2FAmg",
+     "title": "（ノーミライ #15）育っていくひな鳥たち　うれしくもあり寂しくもあり、というお話",
+     "date": "2026-12-04",
+     "durationMs": 2637855
+    },
+    {
      "id": "0F7ArmN7LfmcTqTyewsUIW",
      "url": "https://open.spotify.com/episode/0F7ArmN7LfmcTqTyewsUIW",
      "title": "（アラサー）新語・流行語と2026年を振り返る　setlog、旅行のときによさそう",
@@ -2470,13 +2477,6 @@
      "title": "（日曜版）結婚興信局",
      "date": "2026-10-04",
      "durationMs": 4839728
-    },
-    {
-     "id": "3Qhcx3wDl9anbIiGQsaCDk",
-     "url": "https://open.spotify.com/episode/3Qhcx3wDl9anbIiGQsaCDk",
-     "title": "（1on1）フジヤマ記者、キナバル登頂　斎藤健一郎さん",
-     "date": "2026-10-04",
-     "durationMs": 6235797
     }
    ]
   }

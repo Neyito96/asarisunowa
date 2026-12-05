@@ -1,19 +1,42 @@
 {
  "summary": {
-  "generatedAt": "2026-12-04T10:54:35.579Z",
-  "spotifyGeneratedAt": "2026-12-04T10:49:12.462Z",
-  "ledgerRows": 6195,
-  "ledgerSpotifyEmpty": 12,
-  "verified": 0,
+  "generatedAt": "2026-12-05T03:10:24.857Z",
+  "spotifyGeneratedAt": "2026-12-05T03:05:07.061Z",
+  "ledgerRows": 6198,
+  "ledgerSpotifyEmpty": 15,
+  "verified": 3,
   "counts": {
-   "VERIFIED_SAME": 277,
+   "VERIFIED": 3,
+   "VERIFIED_SAME": 274,
    "NO_ROW": 12,
    "CANDIDATE": 58,
    "HOLD": 1
   },
   "emptyNotInSpotifyList": 1
  },
- "verified": [],
+ "verified": [
+  {
+   "ep": "EP-06821",
+   "url": "https://open.spotify.com/episode/0k4F9rHCFwIGuiXIgG4M68",
+   "show": "ニュースの現場から",
+   "title": "（ポリレビ #22）防衛費の増額幅、高市政権内部で綱引き　東京一極集中の税収、地方に回せる？",
+   "spotifyDate": "2026-12-04"
+  },
+  {
+   "ep": "EP-06822",
+   "url": "https://open.spotify.com/episode/0PLgvfIxWeQeuy5mwFsLas",
+   "show": "スポンジ",
+   "title": "（相撲 #36）大の里が連覇「来年も横綱2人で引っ張りたい」　盛り上げた若元春・若隆景きょうだい",
+   "spotifyDate": "2026-12-04"
+  },
+  {
+   "ep": "EP-06823",
+   "url": "https://open.spotify.com/episode/2x1BXdVdxC7nYrBep2FAmg",
+   "show": "ドーナツ",
+   "title": "（ノーミライ #15）育っていくひな鳥たち　うれしくもあり寂しくもあり、というお話",
+   "spotifyDate": "2026-12-04"
+  }
+ ],
  "others": [
   {
    "show": "ニュースの現場から",
@@ -774,6 +797,33 @@
    "status": "CANDIDATE",
    "reason": "題名・日付は一致・長さが合わない",
    "spotifyUrl": "https://open.spotify.com/episode/6X2igV0msoGTnEenJo2vKi"
+  },
+  {
+   "ep": "EP-06821",
+   "show": "ニュースの現場から",
+   "title": "（ポリレビ #22）防衛費の増額幅、高市政権内部で綱引き　東京一極集中の税収、地方に回せる？",
+   "published": "2026/12/05 04:00",
+   "status": "VERIFIED",
+   "reason": "番組ID・題名・日付・長さが一致",
+   "spotifyUrl": "https://open.spotify.com/episode/0k4F9rHCFwIGuiXIgG4M68"
+  },
+  {
+   "ep": "EP-06822",
+   "show": "スポンジ",
+   "title": "（相撲 #36）大の里が連覇「来年も横綱2人で引っ張りたい」　盛り上げた若元春・若隆景きょうだい",
+   "published": "2026/12/05 04:00",
+   "status": "VERIFIED",
+   "reason": "番組ID・題名・日付・長さが一致",
+   "spotifyUrl": "https://open.spotify.com/episode/0PLgvfIxWeQeuy5mwFsLas"
+  },
+  {
+   "ep": "EP-06823",
+   "show": "ドーナツ",
+   "title": "（ノーミライ #15）育っていくひな鳥たち　うれしくもあり寂しくもあり、というお話",
+   "published": "2026/12/05 04:00",
+   "status": "VERIFIED",
+   "reason": "番組ID・題名・日付・長さが一致",
+   "spotifyUrl": "https://open.spotify.com/episode/2x1BXdVdxC7nYrBep2FAmg"
   }
  ]
 }
